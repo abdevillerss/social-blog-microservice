@@ -1,0 +1,300 @@
+{"level":"info","message":"Server running on port 5000","service":"identity-service","timestamp":"2025-08-16T08:30:46.921Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-16T08:30:48.872Z"}
+{"level":"info","message":"Server running on port 5000","service":"identity-service","timestamp":"2025-08-16T09:42:21.250Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-16T09:42:22.883Z"}
+{"level":"info","message":"Server running on port 5000","service":"identity-service","timestamp":"2025-08-16T09:46:41.007Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-16T09:46:42.687Z"}
+{"level":"info","message":"Server running on port 5000","service":"identity-service","timestamp":"2025-08-16T09:48:32.745Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-16T09:48:34.834Z"}
+{"level":"info","message":"Server running on port 5000","service":"identity-service","timestamp":"2025-08-16T09:49:48.471Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-16T09:49:49.877Z"}
+{"level":"info","message":"Server running on port 5000","service":"identity-service","timestamp":"2025-08-16T09:52:47.663Z"}
+{"level":"info","message":"Server running on port 5000","service":"identity-service","timestamp":"2025-08-16T09:52:48.425Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-16T09:52:49.833Z"}
+{"level":"info","message":"Server running on port 5000","service":"identity-service","timestamp":"2025-08-16T09:55:50.408Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-16T09:55:52.195Z"}
+{"level":"info","message":"Server running on port 5000","service":"identity-service","timestamp":"2025-08-16T09:56:08.903Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-16T09:56:10.159Z"}
+{"level":"info","message":"Server running on port 5000","service":"identity-service","timestamp":"2025-08-16T09:56:16.850Z"}
+{"level":"info","message":"Server running on port 5000","service":"identity-service","timestamp":"2025-08-16T09:56:18.380Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-16T09:56:19.958Z"}
+{"level":"info","message":"Server running on port 8000","service":"identity-service","timestamp":"2025-08-16T09:56:37.733Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-16T09:56:38.999Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-16T09:56:40.331Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-16T09:56:41.558Z"}
+{"level":"info","message":"Received GET to /api/auth/register","service":"identity-service","timestamp":"2025-08-16T09:57:01.247Z"}
+{"level":"info","message":"Body: {\"username\":\"sai pallavi\",\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-16T09:57:01.247Z"}
+{"level":"info","message":"Received POST to /api/auth/register","service":"identity-service","timestamp":"2025-08-16T09:58:13.228Z"}
+{"level":"info","message":"Body: {\"username\":\"sai pallavi\",\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-16T09:58:13.229Z"}
+{"0":"\"","1":"u","10":" ","11":"l","12":"e","13":"n","14":"g","15":"t","16":"h","17":" ","18":"m","19":"u","2":"s","20":"s","21":"t","22":" ","23":"b","24":"e","25":" ","26":"l","27":"e","28":"s","29":"s","3":"e","30":" ","31":"t","32":"h","33":"a","34":"n","35":" ","36":"o","37":"r","38":" ","39":"e","4":"r","40":"q","41":"u","42":"a","43":"l","44":" ","45":"t","46":"o","47":" ","48":"1","49":"0","5":"n","50":" ","51":"c","52":"h","53":"a","54":"r","55":"a","56":"c","57":"t","58":"e","59":"r","6":"a","60":"s","61":" ","62":"l","63":"o","64":"n","65":"g","7":"m","8":"e","9":"\"","level":"warn","message":"Validation Error","service":"identity-service","timestamp":"2025-08-16T09:58:13.249Z"}
+{"level":"info","message":"Received POST to /api/auth/register","service":"identity-service","timestamp":"2025-08-16T09:58:14.338Z"}
+{"level":"info","message":"Body: {\"username\":\"sai pallavi\",\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-16T09:58:14.338Z"}
+{"0":"\"","1":"u","10":" ","11":"l","12":"e","13":"n","14":"g","15":"t","16":"h","17":" ","18":"m","19":"u","2":"s","20":"s","21":"t","22":" ","23":"b","24":"e","25":" ","26":"l","27":"e","28":"s","29":"s","3":"e","30":" ","31":"t","32":"h","33":"a","34":"n","35":" ","36":"o","37":"r","38":" ","39":"e","4":"r","40":"q","41":"u","42":"a","43":"l","44":" ","45":"t","46":"o","47":" ","48":"1","49":"0","5":"n","50":" ","51":"c","52":"h","53":"a","54":"r","55":"a","56":"c","57":"t","58":"e","59":"r","6":"a","60":"s","61":" ","62":"l","63":"o","64":"n","65":"g","7":"m","8":"e","9":"\"","level":"warn","message":"Validation Error","service":"identity-service","timestamp":"2025-08-16T09:58:14.340Z"}
+{"level":"info","message":"Received POST to /api/auth/register","service":"identity-service","timestamp":"2025-08-16T09:58:21.364Z"}
+{"level":"info","message":"Body: {\"username\":\"sai pallavi\",\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-16T09:58:21.365Z"}
+{"0":"\"","1":"u","10":" ","11":"l","12":"e","13":"n","14":"g","15":"t","16":"h","17":" ","18":"m","19":"u","2":"s","20":"s","21":"t","22":" ","23":"b","24":"e","25":" ","26":"l","27":"e","28":"s","29":"s","3":"e","30":" ","31":"t","32":"h","33":"a","34":"n","35":" ","36":"o","37":"r","38":" ","39":"e","4":"r","40":"q","41":"u","42":"a","43":"l","44":" ","45":"t","46":"o","47":" ","48":"1","49":"0","5":"n","50":" ","51":"c","52":"h","53":"a","54":"r","55":"a","56":"c","57":"t","58":"e","59":"r","6":"a","60":"s","61":" ","62":"l","63":"o","64":"n","65":"g","7":"m","8":"e","9":"\"","level":"warn","message":"Validation Error","service":"identity-service","timestamp":"2025-08-16T09:58:21.369Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-16T10:00:24.628Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-16T10:00:26.240Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-16T10:00:31.098Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-16T10:00:32.400Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-16T10:01:17.736Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-16T10:01:19.243Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-16T10:01:42.239Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-16T10:01:44.121Z"}
+{"level":"info","message":"Received POST to /api/auth/register","service":"identity-service","timestamp":"2025-08-16T10:01:50.072Z"}
+{"level":"info","message":"Body: {\"username\":\"sai pallavi\",\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-16T10:01:50.073Z"}
+{"0":"\"","1":"u","10":" ","11":"l","12":"e","13":"n","14":"g","15":"t","16":"h","17":" ","18":"m","19":"u","2":"s","20":"s","21":"t","22":" ","23":"b","24":"e","25":" ","26":"l","27":"e","28":"s","29":"s","3":"e","30":" ","31":"t","32":"h","33":"a","34":"n","35":" ","36":"o","37":"r","38":" ","39":"e","4":"r","40":"q","41":"u","42":"a","43":"l","44":" ","45":"t","46":"o","47":" ","48":"1","49":"0","5":"n","50":" ","51":"c","52":"h","53":"a","54":"r","55":"a","56":"c","57":"t","58":"e","59":"r","6":"a","60":"s","61":" ","62":"l","63":"o","64":"n","65":"g","7":"m","8":"e","9":"\"","level":"warn","message":"Validation Error","service":"identity-service","timestamp":"2025-08-16T10:01:50.087Z"}
+{"level":"info","message":"Received POST to /api/auth/register","service":"identity-service","timestamp":"2025-08-16T10:01:50.960Z"}
+{"level":"info","message":"Body: {\"username\":\"sai pallavi\",\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-16T10:01:50.961Z"}
+{"0":"\"","1":"u","10":" ","11":"l","12":"e","13":"n","14":"g","15":"t","16":"h","17":" ","18":"m","19":"u","2":"s","20":"s","21":"t","22":" ","23":"b","24":"e","25":" ","26":"l","27":"e","28":"s","29":"s","3":"e","30":" ","31":"t","32":"h","33":"a","34":"n","35":" ","36":"o","37":"r","38":" ","39":"e","4":"r","40":"q","41":"u","42":"a","43":"l","44":" ","45":"t","46":"o","47":" ","48":"1","49":"0","5":"n","50":" ","51":"c","52":"h","53":"a","54":"r","55":"a","56":"c","57":"t","58":"e","59":"r","6":"a","60":"s","61":" ","62":"l","63":"o","64":"n","65":"g","7":"m","8":"e","9":"\"","level":"warn","message":"Validation Error","service":"identity-service","timestamp":"2025-08-16T10:01:50.976Z"}
+{"level":"info","message":"Received POST to /api/auth/register","service":"identity-service","timestamp":"2025-08-16T10:01:51.401Z"}
+{"level":"info","message":"Body: {\"username\":\"sai pallavi\",\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-16T10:01:51.402Z"}
+{"0":"\"","1":"u","10":" ","11":"l","12":"e","13":"n","14":"g","15":"t","16":"h","17":" ","18":"m","19":"u","2":"s","20":"s","21":"t","22":" ","23":"b","24":"e","25":" ","26":"l","27":"e","28":"s","29":"s","3":"e","30":" ","31":"t","32":"h","33":"a","34":"n","35":" ","36":"o","37":"r","38":" ","39":"e","4":"r","40":"q","41":"u","42":"a","43":"l","44":" ","45":"t","46":"o","47":" ","48":"1","49":"0","5":"n","50":" ","51":"c","52":"h","53":"a","54":"r","55":"a","56":"c","57":"t","58":"e","59":"r","6":"a","60":"s","61":" ","62":"l","63":"o","64":"n","65":"g","7":"m","8":"e","9":"\"","level":"warn","message":"Validation Error","service":"identity-service","timestamp":"2025-08-16T10:01:51.405Z"}
+{"level":"info","message":"Received POST to /api/auth/register","service":"identity-service","timestamp":"2025-08-16T10:01:52.044Z"}
+{"level":"info","message":"Body: {\"username\":\"sai pallavi\",\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-16T10:01:52.045Z"}
+{"0":"\"","1":"u","10":" ","11":"l","12":"e","13":"n","14":"g","15":"t","16":"h","17":" ","18":"m","19":"u","2":"s","20":"s","21":"t","22":" ","23":"b","24":"e","25":" ","26":"l","27":"e","28":"s","29":"s","3":"e","30":" ","31":"t","32":"h","33":"a","34":"n","35":" ","36":"o","37":"r","38":" ","39":"e","4":"r","40":"q","41":"u","42":"a","43":"l","44":" ","45":"t","46":"o","47":" ","48":"1","49":"0","5":"n","50":" ","51":"c","52":"h","53":"a","54":"r","55":"a","56":"c","57":"t","58":"e","59":"r","6":"a","60":"s","61":" ","62":"l","63":"o","64":"n","65":"g","7":"m","8":"e","9":"\"","level":"warn","message":"Validation Error","service":"identity-service","timestamp":"2025-08-16T10:01:52.047Z"}
+{"level":"info","message":"Received POST to /api/auth/register","service":"identity-service","timestamp":"2025-08-16T10:03:52.717Z"}
+{"level":"info","message":"Body: {\"username\":\"saipallavi\",\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-16T10:03:52.718Z"}
+{"buffer":{"data":[104,160,87,136,190,91,217,20,72,12,155,195],"type":"Buffer"},"level":"info","message":"User registered successfully","service":"identity-service","timestamp":"2025-08-16T10:03:53.016Z"}
+{"level":"info","message":"Received POST to /api/auth/register","service":"identity-service","timestamp":"2025-08-16T10:04:12.952Z"}
+{"level":"info","message":"Body: {\"username\":\"sai pallavi\",\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-16T10:04:12.952Z"}
+{"0":"\"","1":"u","10":" ","11":"l","12":"e","13":"n","14":"g","15":"t","16":"h","17":" ","18":"m","19":"u","2":"s","20":"s","21":"t","22":" ","23":"b","24":"e","25":" ","26":"l","27":"e","28":"s","29":"s","3":"e","30":" ","31":"t","32":"h","33":"a","34":"n","35":" ","36":"o","37":"r","38":" ","39":"e","4":"r","40":"q","41":"u","42":"a","43":"l","44":" ","45":"t","46":"o","47":" ","48":"1","49":"0","5":"n","50":" ","51":"c","52":"h","53":"a","54":"r","55":"a","56":"c","57":"t","58":"e","59":"r","6":"a","60":"s","61":" ","62":"l","63":"o","64":"n","65":"g","7":"m","8":"e","9":"\"","level":"warn","message":"Validation Error","service":"identity-service","timestamp":"2025-08-16T10:04:12.955Z"}
+{"level":"info","message":"Received POST to /api/auth/register","service":"identity-service","timestamp":"2025-08-16T10:04:20.896Z"}
+{"level":"info","message":"Body: {\"username\":\"saipallavi\",\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-16T10:04:20.897Z"}
+{"level":"warn","message":"User already exists","service":"identity-service","timestamp":"2025-08-16T10:04:21.022Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-16T13:19:59.522Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-16T13:20:01.280Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:31:30.349Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:31:32.734Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:31:40.876Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:31:42.427Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:31:48.265Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:31:50.549Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:31:52.080Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:31:53.625Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:31:54.555Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:31:55.911Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:32:16.793Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:32:18.482Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:32:19.760Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:32:21.271Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:32:22.365Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:32:23.635Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:32:34.262Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:32:35.668Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:32:48.295Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:32:50.232Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:32:59.662Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:33:05.164Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:33:06.633Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:33:09.273Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:33:10.774Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:34:01.721Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:34:05.545Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:34:07.441Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:34:15.972Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:34:17.157Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:34:22.499Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:34:24.552Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:34:46.146Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:34:47.505Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:34:55.411Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:34:56.987Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:35:10.983Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:35:12.840Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:35:19.362Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:35:20.991Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:35:22.025Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:35:23.961Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:36:08.034Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:36:09.669Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:36:12.777Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:36:16.912Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:36:17.469Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:36:19.029Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:36:21.926Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:36:23.521Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:37:08.073Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:37:09.798Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:37:11.625Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:37:13.545Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:37:14.810Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:37:16.349Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:37:17.186Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:37:18.829Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:37:20.992Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:37:22.443Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:37:25.277Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:37:26.794Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:37:56.548Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:37:58.022Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:38:04.183Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:38:06.083Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:38:37.215Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:38:39.084Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:38:42.053Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:38:43.562Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:39:10.663Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:39:12.509Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:39:17.208Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:39:18.630Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:39:47.046Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:39:48.546Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:40:11.545Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:40:13.582Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:40:15.204Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:40:18.875Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:40:20.187Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:40:23.187Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:40:24.678Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:40:25.469Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:40:26.839Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:40:28.292Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:40:29.906Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:40:57.146Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:41:02.027Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:41:04.058Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:41:05.428Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:41:14.992Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:41:16.812Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:41:19.676Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:41:21.012Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:41:22.428Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:42:15.858Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:42:17.642Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:42:19.459Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:42:21.038Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:42:40.194Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:42:41.670Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-17T17:43:04.509Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-17T17:43:05.919Z"}
+{"level":"info","message":"Server running on port 8001","service":"identity-service","timestamp":"2025-08-18T14:18:50.865Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-18T14:18:53.277Z"}
+{"level":"info","message":"Server running on port 3001","service":"identity-service","timestamp":"2025-08-18T14:19:01.866Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-18T14:19:03.196Z"}
+{"level":"info","message":"Server running on port 3001","service":"identity-service","timestamp":"2025-08-18T17:01:33.993Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-18T17:01:36.296Z"}
+{"level":"info","message":"Received POST to /api/auth/login%20","service":"identity-service","timestamp":"2025-08-18T17:02:39.715Z"}
+{"level":"info","message":"Body: {\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-18T17:02:39.717Z"}
+{"level":"info","message":"Received POST to /v1/post/createpost","service":"identity-service","timestamp":"2025-08-18T17:03:46.771Z"}
+{"level":"info","message":"Body: {\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-18T17:03:46.774Z"}
+{"level":"info","message":"Received POST to /v1/post/createpost","service":"identity-service","timestamp":"2025-08-18T17:03:50.712Z"}
+{"level":"info","message":"Body: {\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-18T17:03:50.714Z"}
+{"level":"info","message":"Received POST to /v1/post/createpost","service":"identity-service","timestamp":"2025-08-18T17:03:51.385Z"}
+{"level":"info","message":"Body: {\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-18T17:03:51.386Z"}
+{"level":"info","message":"Server running on port 3001","service":"identity-service","timestamp":"2025-08-18T17:47:51.885Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-18T17:47:54.089Z"}
+{"level":"info","message":"Server running on port 3001","service":"identity-service","timestamp":"2025-08-18T17:56:52.071Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-18T17:56:54.390Z"}
+{"level":"info","message":"Server running on port 3001","service":"identity-service","timestamp":"2025-08-18T18:01:38.902Z"}
+{"level":"info","message":"Server running on port 3001","service":"identity-service","timestamp":"2025-08-18T18:01:40.858Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-18T18:01:42.469Z"}
+{"level":"info","message":"Server running on port 3001","service":"identity-service","timestamp":"2025-08-18T18:02:33.025Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-18T18:02:34.830Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-18T18:10:06.632Z"}
+{"level":"info","message":"Body: {\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-18T18:10:06.633Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-18T18:10:06.645Z"}
+{"level":"warn","message":"Validation Error: \"username\" is required","service":"identity-service","timestamp":"2025-08-18T18:10:06.648Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-18T18:10:45.095Z"}
+{"level":"info","message":"Body: {\"username\":\"saipallavi\",\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-18T18:10:45.095Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-18T18:10:45.100Z"}
+{"level":"info","message":"Server running on port 3001","service":"identity-service","timestamp":"2025-08-18T18:15:22.392Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-18T18:15:24.988Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-18T18:16:42.214Z"}
+{"level":"info","message":"Body: {\"username\":\"saipallavi\",\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-18T18:16:42.214Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-18T18:16:42.218Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-18T18:37:28.503Z"}
+{"level":"info","message":"Body: {\"username\":\"saipallavi\",\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-18T18:37:28.505Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-18T18:37:28.508Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-18T18:55:28.214Z"}
+{"level":"info","message":"Body: {\"username\":\"saipallavi\",\"email\":\"pallavi@gmail.com\",\"password\":\"123445\"}","service":"identity-service","timestamp":"2025-08-18T18:55:28.215Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-18T18:55:28.219Z"}
+{"level":"info","message":"Server running on port 3001","service":"identity-service","timestamp":"2025-08-20T20:42:54.329Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-20T20:42:56.651Z"}
+{"0":"r","1":"e","2":"a","3":"s","4":"o","5":"n","6":":","level":"error","message":"Unhandled Rejection at:","service":"identity-service","timestamp":"2025-08-20T20:43:05.356Z"}
+{"0":"r","1":"e","2":"a","3":"s","4":"o","5":"n","6":":","level":"error","message":"Unhandled Rejection at:","service":"identity-service","timestamp":"2025-08-20T20:43:05.359Z"}
+{"level":"info","message":"Server running on port 3001","service":"identity-service","timestamp":"2025-08-20T20:43:41.730Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-20T20:43:54.250Z"}
+{"level":"info","message":"Received POST to /api/auth/register","service":"identity-service","timestamp":"2025-08-20T20:48:03.456Z"}
+{"level":"info","message":"Body: {\"username\":\"saipallavi\",\"email\":\"pallavi@gmail.com\",\"password\":\"11111\"}","service":"identity-service","timestamp":"2025-08-20T20:48:03.457Z"}
+{"level":"warn","message":"Validation Error: \"password\" length must be at least 6 characters long","service":"identity-service","timestamp":"2025-08-20T20:48:03.475Z"}
+{"level":"info","message":"Received POST to /api/auth/register","service":"identity-service","timestamp":"2025-08-20T20:48:08.761Z"}
+{"level":"info","message":"Body: {\"username\":\"saipallavi\",\"email\":\"pallavi@gmail.com\",\"password\":\"111111\"}","service":"identity-service","timestamp":"2025-08-20T20:48:08.762Z"}
+{"level":"warn","message":"User already exists","service":"identity-service","timestamp":"2025-08-20T20:48:08.892Z"}
+{"level":"info","message":"Received POST to /api/auth/register","service":"identity-service","timestamp":"2025-08-20T20:48:32.039Z"}
+{"level":"info","message":"Body: {\"username\":\"sreeleela\",\"email\":\"leela@gmail.com\",\"password\":\"111111\"}","service":"identity-service","timestamp":"2025-08-20T20:48:32.040Z"}
+{"level":"info","message":"User registered successfully: 68a634a0435079b03acacaf3","service":"identity-service","timestamp":"2025-08-20T20:48:32.376Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-20T20:49:18.671Z"}
+{"level":"info","message":"Body: {\"username\":\"sreeleela\",\"password\":\"111111\"}","service":"identity-service","timestamp":"2025-08-20T20:49:18.671Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-20T20:49:18.672Z"}
+{"level":"warn","message":"Validation Error: \"email\" is required","service":"identity-service","timestamp":"2025-08-20T20:49:18.673Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-20T20:49:27.035Z"}
+{"level":"info","message":"Body: {\"email\":\"leela@gmail.com\",\"password\":\"111111\"}","service":"identity-service","timestamp":"2025-08-20T20:49:27.036Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-20T20:49:27.037Z"}
+{"level":"warn","message":"Validation Error: \"username\" is required","service":"identity-service","timestamp":"2025-08-20T20:49:27.038Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-20T20:49:46.143Z"}
+{"level":"info","message":"Body: {\"username\":\"sreeleela\",\"email\":\"leela@gmail.com\",\"password\":\"111111\"}","service":"identity-service","timestamp":"2025-08-20T20:49:46.143Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-20T20:49:46.144Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-20T21:04:50.070Z"}
+{"level":"info","message":"Body: {\"username\":\"sreeleela\",\"email\":\"leela@gmail.com\",\"password\":\"111111\"}","service":"identity-service","timestamp":"2025-08-20T21:04:50.071Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-20T21:04:50.080Z"}
+{"level":"info","message":"Server running on port 3000","service":"identity-service","timestamp":"2025-08-22T14:37:16.723Z"}
+{"level":"error","message":"Connection to DB failed The `uri` parameter to `openUri()` must be a string, got \"undefined\". Make sure the first parameter to `mongoose.connect()` or `mongoose.createConnection()` is a string.","service":"identity-service","stack":"MongooseError: The `uri` parameter to `openUri()` must be a string, got \"undefined\". Make sure the first parameter to `mongoose.connect()` or `mongoose.createConnection()` is a string.\n    at NativeConnection.createClient (/Users/pavan/social-microservices/identity-service/node_modules/mongoose/lib/drivers/node-mongodb-native/connection.js:237:11)\n    at NativeConnection.openUri (/Users/pavan/social-microservices/identity-service/node_modules/mongoose/lib/connection.js:1071:34)\n    at Mongoose.connect (/Users/pavan/social-microservices/identity-service/node_modules/mongoose/lib/mongoose.js:450:15)\n    at Object.<anonymous> (/Users/pavan/social-microservices/identity-service/src/server.js:21:4)\n    at Module._compile (node:internal/modules/cjs/loader:1688:14)\n    at Object..js (node:internal/modules/cjs/loader:1820:10)\n    at Module.load (node:internal/modules/cjs/loader:1423:32)\n    at Function._load (node:internal/modules/cjs/loader:1246:12)\n    at TracingChannel.traceSync (node:diagnostics_channel:322:14)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)","timestamp":"2025-08-22T14:37:16.726Z"}
+{"level":"info","message":"Server running on port 3001","service":"identity-service","timestamp":"2025-08-22T17:59:20.198Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-22T17:59:21.434Z"}
+{"level":"info","message":"Received POST to /api/auth/register","service":"identity-service","timestamp":"2025-08-22T18:30:42.656Z"}
+{"level":"info","message":"Body: {\"username\":\"ruku\",\"email\":\"ruku@gmail.com\",\"password\":\"12345678\"}","service":"identity-service","timestamp":"2025-08-22T18:30:42.657Z"}
+{"level":"info","message":"User registered successfully: 68a8b752a10632bfb0c2263c","service":"identity-service","timestamp":"2025-08-22T18:30:42.881Z"}
+{"level":"info","message":"Received GET to /api/auth/login","service":"identity-service","timestamp":"2025-08-22T18:31:40.740Z"}
+{"level":"info","message":"Body: {\"username\":\"ruku\",\"email\":\"ruku@gmail.com\",\"password\":\"12345678\"}","service":"identity-service","timestamp":"2025-08-22T18:31:40.741Z"}
+{"level":"info","message":"Received GET to /api/auth/login","service":"identity-service","timestamp":"2025-08-22T18:31:59.393Z"}
+{"level":"info","message":"Body: {\"email\":\"ruku@gmail.com\",\"password\":\"12345678\"}","service":"identity-service","timestamp":"2025-08-22T18:31:59.394Z"}
+{"level":"info","message":"Received GET to /api/auth/login","service":"identity-service","timestamp":"2025-08-22T18:32:00.425Z"}
+{"level":"info","message":"Body: {\"email\":\"ruku@gmail.com\",\"password\":\"12345678\"}","service":"identity-service","timestamp":"2025-08-22T18:32:00.430Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-22T18:32:55.365Z"}
+{"level":"info","message":"Body: {\"email\":\"ruku@gmail.com\",\"password\":\"12345678\"}","service":"identity-service","timestamp":"2025-08-22T18:32:55.365Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-22T18:32:55.369Z"}
+{"level":"warn","message":"Validation Error: \"username\" is required","service":"identity-service","timestamp":"2025-08-22T18:32:55.372Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-22T18:33:07.917Z"}
+{"level":"info","message":"Body: {\"username\":\"ruku\",\"email\":\"ruku@gmail.com\",\"password\":\"12345678\"}","service":"identity-service","timestamp":"2025-08-22T18:33:07.917Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-22T18:33:07.919Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-22T18:47:57.024Z"}
+{"level":"info","message":"Body: {\"username\":\"ruku\",\"email\":\"ruku@gmail.com\",\"password\":\"12345678\"}","service":"identity-service","timestamp":"2025-08-22T18:47:57.025Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-22T18:47:57.026Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-22T19:02:58.735Z"}
+{"level":"info","message":"Body: {\"username\":\"ruku\",\"email\":\"ruku@gmail.com\",\"password\":\"12345678\"}","service":"identity-service","timestamp":"2025-08-22T19:02:58.736Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-22T19:02:58.745Z"}
+{"level":"info","message":"Server running on port 3001","service":"identity-service","timestamp":"2025-08-23T12:15:32.552Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-23T12:15:33.474Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-23T12:15:50.599Z"}
+{"level":"info","message":"Body: {\"username\":\"ruku\",\"email\":\"ruku@gmail.com\",\"password\":\"12345678\"}","service":"identity-service","timestamp":"2025-08-23T12:15:50.599Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-23T12:15:50.605Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-23T12:45:52.911Z"}
+{"level":"info","message":"Body: {\"username\":\"ruku\",\"email\":\"ruku@gmail.com\",\"password\":\"12345678\"}","service":"identity-service","timestamp":"2025-08-23T12:45:52.912Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-23T12:45:52.922Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-23T12:54:42.068Z"}
+{"level":"info","message":"Body: {\"username\":\"ruku\",\"email\":\"ruku@gmail.com\",\"password\":\"12345678\"}","service":"identity-service","timestamp":"2025-08-23T12:54:42.069Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-23T12:54:42.071Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-23T13:04:39.507Z"}
+{"level":"info","message":"Body: {\"username\":\"ruku\",\"email\":\"ruku@gmail.com\",\"password\":\"12345678\"}","service":"identity-service","timestamp":"2025-08-23T13:04:39.508Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-23T13:04:39.509Z"}
+{"level":"info","message":"Server running on port 3001","service":"identity-service","timestamp":"2025-08-24T12:01:20.680Z"}
+{"level":"info","message":"Connected to MongoDB","service":"identity-service","timestamp":"2025-08-24T12:01:21.711Z"}
+{"level":"info","message":"Received POST to /api/auth/register","service":"identity-service","timestamp":"2025-08-24T12:24:48.500Z"}
+{"level":"info","message":"Body: {\"username\":\"kidu\",\"email\":\"kidulohar@gmail.com\",\"password\":\"12345678\"}","service":"identity-service","timestamp":"2025-08-24T12:24:48.502Z"}
+{"level":"info","message":"User registered successfully: 68ab04900de87f3df766f327","service":"identity-service","timestamp":"2025-08-24T12:24:48.732Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-24T12:25:09.133Z"}
+{"level":"info","message":"Body: {\"username\":\"kidu\",\"email\":\"kidulohar@gmail.com\",\"password\":\"12345678\"}","service":"identity-service","timestamp":"2025-08-24T12:25:09.133Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-24T12:25:09.135Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-24T14:57:03.090Z"}
+{"level":"info","message":"Body: {\"username\":\"kidu\",\"email\":\"kidulohar@gmail.com\",\"password\":\"12345678\"}","service":"identity-service","timestamp":"2025-08-24T14:57:03.091Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-24T14:57:03.095Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-24T15:00:36.063Z"}
+{"level":"info","message":"Body: {\"username\":\"kidu\",\"email\":\"kidulohar@gmail.com\",\"password\":\"12345678\"}","service":"identity-service","timestamp":"2025-08-24T15:00:36.063Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-24T15:00:36.065Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-24T17:42:33.053Z"}
+{"level":"info","message":"Body: {\"username\":\"kidu\",\"email\":\"kidulohar@gmail.com\",\"password\":\"12345678\"}","service":"identity-service","timestamp":"2025-08-24T17:42:33.054Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-24T17:42:33.062Z"}
+{"level":"info","message":"Received POST to /api/auth/login","service":"identity-service","timestamp":"2025-08-24T18:42:57.742Z"}
+{"level":"info","message":"Body: {\"username\":\"kidu\",\"email\":\"kidulohar@gmail.com\",\"password\":\"12345678\"}","service":"identity-service","timestamp":"2025-08-24T18:42:57.743Z"}
+{"level":"info","message":"Login endpoint reached","service":"identity-service","timestamp":"2025-08-24T18:42:57.744Z"}

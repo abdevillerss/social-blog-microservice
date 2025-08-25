@@ -1,0 +1,28 @@
+const mongoose= require('mongoose');
+
+const mediaSchema = new mongoose.Schema({
+    publicId:{
+        type:String,
+        required:true
+    },
+    originalname :{
+        type:String,
+        required:true
+    },
+    mimeType:{
+     type:String,
+        required:true
+    },
+    url:{
+          type:String,
+        required:true
+    },
+    userId:{
+          type:String,
+          ref:'User',
+        required:true
+    }
+},{timestamps:true});
+
+module.exports= mongoose.model('Media',mediaSchema);
+

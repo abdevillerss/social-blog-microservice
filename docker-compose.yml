@@ -1,0 +1,82 @@
+# Use version '3.8' or higher for modern features
+version: '3.8'
+
+# This is the main section where all our containers are defined
+services:
+  # The receptionist: the single entry point for all user traffic
+  api-gateway:
+    build: ./api-gateway
+    ports:
+      - "3000:3000" # Expose port 3000 to your Mac
+    env_file: ./api-gateway/.env 
+    depends_on:
+      - redis 
+      - rabbitmq
+    environment:
+      # IMPORTANT: Use service names, not 'localhost', to connect to other containers
+      - REDIS_URI=redis://redis:6379
+      - RABBITMQ_URI=amqp://rabbitmq:5672
+
+  # The security guard: handles user authentication and authorization
+  identity-service:
+    build: ./identity-service
+    env_file: ./identity-service/.env 
+    depends_on:
+      - redis 
+      - rabbitmq
+    environment:
+      - REDIS_URI=redis://redis:6379
+      - RABBITMQ_URI=amqp://rabbitmq:5672
+
+  # The content manager: handles creating, reading, updating posts
+  post-service:
+    build: ./post-service
+    env_file: ./post-service/.env 
+    depends_on:
+      - redis 
+      - rabbitmq
+    environment:
+      - REDIS_URI=redis://redis:6379
+      - RABBITMQ_URI=amqp://rabbitmq:5672
+
+  # The archivist: handles file/image uploads and storage
+  media-service:
+    build: ./media-service
+    env_file: ./media-service/.env 
+    depends_on:
+      - redis 
+      - rabbitmq
+    environment:
+      - REDIS_URI=redis://redis:6379
+      - RABBITMQ_URI=amqp://rabbitmq:5672
+
+  # The librarian: handles searching and indexing content
+  search-service:
+    build: ./search-service
+    env_file: ./search-service/.env 
+    depends_on:
+      - redis 
+      - rabbitmq
+    environment:
+      - REDIS_URI=redis://redis:6379
+      - RABBITMQ_URI=amqp://rabbitmq:5672
+
+  # The fast whiteboard: A high-speed cache for all services
+  redis:
+    image: redis:alpine
+    ports:
+      - "6379:6379" # Exposing this port is good for debugging from your Mac
+
+  # The mailroom: A message broker for services to communicate indirectly
+  rabbitmq:
+    # Corrected spelling from 'manegement'
+    image: rabbitmq:3-management 
+    ports:
+      - "5672:5672"   # Port for applications to connect
+      - "15672:15672" # Port for the web management UI
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      # Corrected spelling from 'intervel'
+      interval: 30s
+      timeout: 10s
+      retries: 5

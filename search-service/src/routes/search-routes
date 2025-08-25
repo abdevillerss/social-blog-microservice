@@ -1,0 +1,14 @@
+const express= require('express');
+
+const {searchpost}= require('../controller/searchcontroller');
+const authentication= require('../middleware/authmiddleware')
+const router= express.Router();
+router.use(authentication);
+
+
+
+router.get('/post',searchpost ); 
+
+
+
+module.exports= router

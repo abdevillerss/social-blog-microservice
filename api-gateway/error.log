@@ -1,0 +1,17 @@
+{"level":"error","message":"Proxy error occurred: ","service":"api-gateway","timestamp":"2025-08-18T18:30:02.172Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-20T21:05:04.775Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-20T21:07:10.308Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-20T21:12:12.035Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-22T18:50:53.564Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-22T18:50:53.569Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-22T19:00:43.343Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-22T19:24:00.203Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-22T19:24:00.204Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-23T12:25:01.904Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-23T12:53:33.519Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-23T12:58:10.742Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-23T12:58:45.952Z"}
+{"level":"error","message":"Proxy error occurred: ","service":"api-gateway","timestamp":"2025-08-24T17:42:52.602Z"}
+{"level":"error","message":"Proxy error occurred: ","service":"api-gateway","timestamp":"2025-08-24T17:42:53.778Z"}
+{"level":"error","message":"Proxy error occurred: ","service":"api-gateway","timestamp":"2025-08-24T17:42:54.632Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-24T18:57:01.455Z"}

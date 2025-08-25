@@ -1,0 +1,264 @@
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-22T17:55:45.858Z"}
+{"level":"error","message":"Connection to DB failed The `uri` parameter to `openUri()` must be a string, got \"undefined\". Make sure the first parameter to `mongoose.connect()` or `mongoose.createConnection()` is a string.","service":"media-service","stack":"MongooseError: The `uri` parameter to `openUri()` must be a string, got \"undefined\". Make sure the first parameter to `mongoose.connect()` or `mongoose.createConnection()` is a string.\n    at NativeConnection.createClient (/Users/pavan/social-microservices/media-service/node_modules/mongoose/lib/drivers/node-mongodb-native/connection.js:237:11)\n    at NativeConnection.openUri (/Users/pavan/social-microservices/media-service/node_modules/mongoose/lib/connection.js:1071:34)\n    at Mongoose.connect (/Users/pavan/social-microservices/media-service/node_modules/mongoose/lib/mongoose.js:450:15)\n    at Object.<anonymous> (/Users/pavan/social-microservices/media-service/src/server.js:23:4)\n    at Module._compile (node:internal/modules/cjs/loader:1688:14)\n    at Object..js (node:internal/modules/cjs/loader:1820:10)\n    at Module.load (node:internal/modules/cjs/loader:1423:32)\n    at Function._load (node:internal/modules/cjs/loader:1246:12)\n    at TracingChannel.traceSync (node:diagnostics_channel:322:14)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)","timestamp":"2025-08-22T17:55:45.864Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-22T17:56:38.458Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-22T17:56:39.534Z"}
+{"level":"info","message":"Received POST to /api/media/upload","service":"media-service","timestamp":"2025-08-22T18:47:38.827Z"}
+{"level":"info","message":"Body: {}","service":"media-service","timestamp":"2025-08-22T18:47:38.828Z"}
+{"level":"info","message":" starting uploading the media ","service":"media-service","timestamp":"2025-08-22T18:47:38.845Z"}
+{"level":"error","message":" roor occured req.file is not a function","service":"media-service","stack":"TypeError: req.file is not a function\n    at uploadmedia (/Users/pavan/social-microservices/media-service/src/controller/media-controller.js:18:54)\n    at Layer.handle [as handle_request] (/Users/pavan/social-microservices/media-service/node_modules/express/lib/router/layer.js:95:5)\n    at next (/Users/pavan/social-microservices/media-service/node_modules/express/lib/router/route.js:149:13)\n    at /Users/pavan/social-microservices/media-service/src/routes/upload_route.js:27:9\n    at Layer.handle [as handle_request] (/Users/pavan/social-microservices/media-service/node_modules/express/lib/router/layer.js:95:5)\n    at next (/Users/pavan/social-microservices/media-service/node_modules/express/lib/router/route.js:149:13)\n    at done (/Users/pavan/social-microservices/media-service/node_modules/multer/lib/make-middleware.js:59:7)\n    at indicateDone (/Users/pavan/social-microservices/media-service/node_modules/multer/lib/make-middleware.js:63:68)\n    at Multipart.<anonymous> (/Users/pavan/social-microservices/media-service/node_modules/multer/lib/make-middleware.js:187:7)\n    at Multipart.emit (node:events:518:28)","timestamp":"2025-08-22T18:47:38.846Z"}
+{"level":"info","message":"Received POST to /api/media/upload","service":"media-service","timestamp":"2025-08-22T18:48:09.477Z"}
+{"level":"info","message":"Body: {}","service":"media-service","timestamp":"2025-08-22T18:48:09.477Z"}
+{"level":"info","message":" starting uploading the media ","service":"media-service","timestamp":"2025-08-22T18:48:09.480Z"}
+{"level":"error","message":" roor occured req.file is not a function","service":"media-service","stack":"TypeError: req.file is not a function\n    at uploadmedia (/Users/pavan/social-microservices/media-service/src/controller/media-controller.js:18:54)\n    at Layer.handle [as handle_request] (/Users/pavan/social-microservices/media-service/node_modules/express/lib/router/layer.js:95:5)\n    at next (/Users/pavan/social-microservices/media-service/node_modules/express/lib/router/route.js:149:13)\n    at /Users/pavan/social-microservices/media-service/src/routes/upload_route.js:27:9\n    at Layer.handle [as handle_request] (/Users/pavan/social-microservices/media-service/node_modules/express/lib/router/layer.js:95:5)\n    at next (/Users/pavan/social-microservices/media-service/node_modules/express/lib/router/route.js:149:13)\n    at done (/Users/pavan/social-microservices/media-service/node_modules/multer/lib/make-middleware.js:59:7)\n    at indicateDone (/Users/pavan/social-microservices/media-service/node_modules/multer/lib/make-middleware.js:63:68)\n    at Multipart.<anonymous> (/Users/pavan/social-microservices/media-service/node_modules/multer/lib/make-middleware.js:187:7)\n    at Multipart.emit (node:events:518:28)","timestamp":"2025-08-22T18:48:09.480Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-22T18:50:54.225Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-22T18:50:55.520Z"}
+{"level":"info","message":"Received POST to /api/media/upload","service":"media-service","timestamp":"2025-08-22T18:51:15.892Z"}
+{"level":"info","message":"Body: {}","service":"media-service","timestamp":"2025-08-22T18:51:15.892Z"}
+{"level":"info","message":" starting uploading the media ","service":"media-service","timestamp":"2025-08-22T18:51:15.901Z"}
+{"level":"info","message":"file detailes : Rukmini_Vasanth_1729935285506_1729935294861.avif type:image/avif","service":"media-service","timestamp":"2025-08-22T18:51:15.901Z"}
+{"level":"info","message":"uploading file starting....","service":"media-service","timestamp":"2025-08-22T18:51:15.901Z"}
+{"level":"error","message":" roor occured Must supply cloud_name","service":"media-service","stack":"Error: Must supply cloud_name\n    at ensureOption (/Users/pavan/social-microservices/media-service/node_modules/cloudinary/lib/utils/ensureOption.js:19:13)\n    at /Users/pavan/social-microservices/media-service/node_modules/cloudinary/lib/utils/index.js:1057:22\n    at Object.api_url (/Users/pavan/social-microservices/media-service/node_modules/cloudinary/lib/utils/index.js:1066:29)\n    at call_api (/Users/pavan/social-microservices/media-service/node_modules/cloudinary/lib/uploader.js:476:23)\n    at Object.upload (/Users/pavan/social-microservices/media-service/node_modules/cloudinary/lib/uploader.js:53:10)\n    at Object.upload_stream (/Users/pavan/social-microservices/media-service/node_modules/cloudinary/lib/uploader.js:40:18)\n    at /Users/pavan/social-microservices/media-service/src/utils/cloudinary.js:14:50\n    at new Promise (<anonymous>)\n    at uploadtocloudinary (/Users/pavan/social-microservices/media-service/src/utils/cloudinary.js:13:12)\n    at uploadmedia (/Users/pavan/social-microservices/media-service/src/controller/media-controller.js:24:40)","timestamp":"2025-08-22T18:51:15.904Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-22T19:02:41.932Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-22T19:02:42.868Z"}
+{"level":"info","message":"Received POST to /api/media/upload","service":"media-service","timestamp":"2025-08-22T19:03:09.963Z"}
+{"level":"info","message":"Body: {}","service":"media-service","timestamp":"2025-08-22T19:03:09.964Z"}
+{"level":"info","message":" starting uploading the media ","service":"media-service","timestamp":"2025-08-22T19:03:09.971Z"}
+{"level":"info","message":"file detailes : Rukmini_Vasanth_1729935285506_1729935294861.avif type:image/avif","service":"media-service","timestamp":"2025-08-22T19:03:09.971Z"}
+{"level":"info","message":"uploading file starting....","service":"media-service","timestamp":"2025-08-22T19:03:09.971Z"}
+{"level":"info","message":"Received POST to /api/media/upload","service":"media-service","timestamp":"2025-08-22T19:21:44.540Z"}
+{"level":"info","message":"Body: {}","service":"media-service","timestamp":"2025-08-22T19:21:44.541Z"}
+{"level":"info","message":" starting uploading the media ","service":"media-service","timestamp":"2025-08-22T19:21:44.557Z"}
+{"level":"info","message":"file detailes : Rukmini_Vasanth_1729935285506_1729935294861.avif type:image/avif","service":"media-service","timestamp":"2025-08-22T19:21:44.557Z"}
+{"level":"info","message":"uploading file starting....","service":"media-service","timestamp":"2025-08-22T19:21:44.557Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-22T19:24:00.732Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-22T19:24:01.803Z"}
+{"level":"info","message":"Received POST to /api/media/upload","service":"media-service","timestamp":"2025-08-22T19:24:12.757Z"}
+{"level":"info","message":"Body: {}","service":"media-service","timestamp":"2025-08-22T19:24:12.759Z"}
+{"level":"info","message":" starting uploading the media ","service":"media-service","timestamp":"2025-08-22T19:24:12.765Z"}
+{"level":"info","message":"file detailes : Rukmini_Vasanth_1729935285506_1729935294861.avif type:image/avif","service":"media-service","timestamp":"2025-08-22T19:24:12.765Z"}
+{"level":"info","message":"uploading file starting....","service":"media-service","timestamp":"2025-08-22T19:24:12.765Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-23T12:15:19.312Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-23T12:15:21.831Z"}
+{"level":"info","message":"Received POST to /api/media/upload","service":"media-service","timestamp":"2025-08-23T12:16:21.563Z"}
+{"level":"info","message":"Body: {}","service":"media-service","timestamp":"2025-08-23T12:16:21.564Z"}
+{"level":"info","message":" starting uploading the media ","service":"media-service","timestamp":"2025-08-23T12:16:21.570Z"}
+{"level":"info","message":"file detailes : Rukmini_Vasanth_1729935285506_1729935294861.avif type:image/avif","service":"media-service","timestamp":"2025-08-23T12:16:21.571Z"}
+{"level":"info","message":"uploading file starting....","service":"media-service","timestamp":"2025-08-23T12:16:21.571Z"}
+{"level":"info","message":"Cloudinary Cloud Name: dm6rftrdv","service":"media-service","timestamp":"2025-08-23T12:25:02.325Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-23T12:25:02.362Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-23T12:25:03.384Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-23T12:38:09.914Z"}
+{"level":"info","message":"Cloudinary Cloud Name: dm6rftrdv","service":"media-service","timestamp":"2025-08-23T12:39:02.212Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-23T12:39:02.226Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-23T12:39:03.056Z"}
+{"level":"info","message":"Cloudinary Cloud Name: dm6rftrdv","service":"media-service","timestamp":"2025-08-23T12:45:20.246Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-23T12:45:20.265Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-23T12:45:21.282Z"}
+{"level":"info","message":"Cloudinary Cloud Name: dm6rftrdv","service":"media-service","timestamp":"2025-08-23T12:45:42.007Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-23T12:45:42.026Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-23T12:45:42.868Z"}
+{"level":"info","message":"Received POST to /api/media/upload","service":"media-service","timestamp":"2025-08-23T12:46:07.238Z"}
+{"level":"info","message":"Body: {}","service":"media-service","timestamp":"2025-08-23T12:46:07.238Z"}
+{"level":"info","message":"--- Starting media upload process ---","service":"media-service","timestamp":"2025-08-23T12:46:07.244Z"}
+{"level":"info","message":"File details received: Rukmini_Vasanth_1729935285506_1729935294861.avif, Type: image/avif","service":"media-service","timestamp":"2025-08-23T12:46:07.244Z"}
+{"level":"info","message":"1. About to upload to Cloudinary...","service":"media-service","timestamp":"2025-08-23T12:46:07.245Z"}
+{"level":"info","message":"Cloudinary Cloud Name: dm6rftrdv","service":"media-service","timestamp":"2025-08-23T12:53:33.928Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-23T12:53:33.947Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-23T12:53:34.874Z"}
+{"level":"info","message":"Cloudinary Cloud Name: dm6rftrdv","service":"media-service","timestamp":"2025-08-23T12:54:05.346Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-23T12:54:05.382Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-23T12:54:06.438Z"}
+{"level":"info","message":"Cloudinary Cloud Name: dm6rftrdv","service":"media-service","timestamp":"2025-08-23T12:54:16.720Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-23T12:54:16.755Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-23T12:54:17.484Z"}
+{"level":"info","message":"--- Cloudinary Ping Test ---","service":"media-service","timestamp":"2025-08-23T12:54:18.882Z"}
+{"level":"info","message":"Ping Success! Connection to Cloudinary is working.","service":"media-service","timestamp":"2025-08-23T12:54:18.882Z"}
+{"level":"info","message":{"rate_limit_allowed":500,"rate_limit_remaining":499,"rate_limit_reset_at":"2025-08-23T13:00:00.000Z","status":"ok"},"service":"media-service","timestamp":"2025-08-23T12:54:18.883Z"}
+{"level":"info","message":"--------------------------","service":"media-service","timestamp":"2025-08-23T12:54:18.883Z"}
+{"level":"info","message":"Received POST to /api/media/upload","service":"media-service","timestamp":"2025-08-23T12:54:37.725Z"}
+{"level":"info","message":"Body: {}","service":"media-service","timestamp":"2025-08-23T12:54:37.726Z"}
+{"level":"info","message":"--- Starting media upload process ---","service":"media-service","timestamp":"2025-08-23T12:54:37.734Z"}
+{"level":"info","message":"File details received: Rukmini_Vasanth_1729935285506_1729935294861.avif, Type: image/avif","service":"media-service","timestamp":"2025-08-23T12:54:37.734Z"}
+{"level":"info","message":"1. About to upload to Cloudinary...","service":"media-service","timestamp":"2025-08-23T12:54:37.734Z"}
+{"level":"info","message":"2. Successfully uploaded to Cloudinary. Public ID: tepwmhuf8ra5smajshkk","service":"media-service","timestamp":"2025-08-23T12:54:40.348Z"}
+{"level":"info","message":"3. Mongoose document created in memory.","service":"media-service","timestamp":"2025-08-23T12:54:40.354Z"}
+{"level":"info","message":"4. About to save to MongoDB...","service":"media-service","timestamp":"2025-08-23T12:54:40.354Z"}
+{"level":"error","message":"--- CATCH BLOCK EXECUTED ---","service":"media-service","timestamp":"2025-08-23T12:54:40.359Z"}
+{"_message":"Media validation failed","errors":{"userId":{"kind":"required","message":"Path `userId` is required.","name":"ValidatorError","path":"userId","properties":{"message":"Path `userId` is required.","path":"userId","type":"required"}}},"level":"error","message":"An error occurred: Media validation failed: userId: Path `userId` is required.","service":"media-service","stack":"ValidationError: Media validation failed: userId: Path `userId` is required.\n    at Document.invalidate (/Users/pavan/social-microservices/media-service/node_modules/mongoose/lib/document.js:3358:32)\n    at /Users/pavan/social-microservices/media-service/node_modules/mongoose/lib/document.js:3119:17\n    at /Users/pavan/social-microservices/media-service/node_modules/mongoose/lib/schemaType.js:1410:9\n    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)","timestamp":"2025-08-23T12:54:40.360Z"}
+{"level":"info","message":"Received POST to /api/media/upload","service":"media-service","timestamp":"2025-08-23T12:54:55.067Z"}
+{"level":"info","message":"Body: {}","service":"media-service","timestamp":"2025-08-23T12:54:55.068Z"}
+{"level":"info","message":"--- Starting media upload process ---","service":"media-service","timestamp":"2025-08-23T12:54:55.070Z"}
+{"level":"info","message":"File details received: Rukmini_Vasanth_1729935285506_1729935294861.avif, Type: image/avif","service":"media-service","timestamp":"2025-08-23T12:54:55.070Z"}
+{"level":"info","message":"1. About to upload to Cloudinary...","service":"media-service","timestamp":"2025-08-23T12:54:55.070Z"}
+{"level":"info","message":"2. Successfully uploaded to Cloudinary. Public ID: priearuov9h1sbdt337x","service":"media-service","timestamp":"2025-08-23T12:54:58.085Z"}
+{"level":"info","message":"3. Mongoose document created in memory.","service":"media-service","timestamp":"2025-08-23T12:54:58.088Z"}
+{"level":"info","message":"4. About to save to MongoDB...","service":"media-service","timestamp":"2025-08-23T12:54:58.089Z"}
+{"level":"error","message":"--- CATCH BLOCK EXECUTED ---","service":"media-service","timestamp":"2025-08-23T12:54:58.092Z"}
+{"_message":"Media validation failed","errors":{"userId":{"kind":"required","message":"Path `userId` is required.","name":"ValidatorError","path":"userId","properties":{"message":"Path `userId` is required.","path":"userId","type":"required"}}},"level":"error","message":"An error occurred: Media validation failed: userId: Path `userId` is required.","service":"media-service","stack":"ValidationError: Media validation failed: userId: Path `userId` is required.\n    at Document.invalidate (/Users/pavan/social-microservices/media-service/node_modules/mongoose/lib/document.js:3358:32)\n    at /Users/pavan/social-microservices/media-service/node_modules/mongoose/lib/document.js:3119:17\n    at /Users/pavan/social-microservices/media-service/node_modules/mongoose/lib/schemaType.js:1410:9\n    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)","timestamp":"2025-08-23T12:54:58.092Z"}
+{"level":"info","message":"Cloudinary Cloud Name: dm6rftrdv","service":"media-service","timestamp":"2025-08-23T12:57:05.485Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-23T12:57:05.520Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-23T12:57:06.685Z"}
+{"level":"info","message":"--- Cloudinary Ping Test ---","service":"media-service","timestamp":"2025-08-23T12:57:07.588Z"}
+{"level":"info","message":"Ping Success! Connection to Cloudinary is working.","service":"media-service","timestamp":"2025-08-23T12:57:07.588Z"}
+{"level":"info","message":{"rate_limit_allowed":500,"rate_limit_remaining":498,"rate_limit_reset_at":"2025-08-23T13:00:00.000Z","status":"ok"},"service":"media-service","timestamp":"2025-08-23T12:57:07.589Z"}
+{"level":"info","message":"--------------------------","service":"media-service","timestamp":"2025-08-23T12:57:07.589Z"}
+{"level":"info","message":"Received POST to /api/media/upload","service":"media-service","timestamp":"2025-08-23T12:57:16.726Z"}
+{"level":"info","message":"Body: {}","service":"media-service","timestamp":"2025-08-23T12:57:16.727Z"}
+{"level":"info","message":"--- Starting media upload process ---","service":"media-service","timestamp":"2025-08-23T12:57:16.735Z"}
+{"level":"info","message":"File details received: Rukmini_Vasanth_1729935285506_1729935294861.avif, Type: image/avif","service":"media-service","timestamp":"2025-08-23T12:57:16.735Z"}
+{"level":"info","message":"1. About to upload to Cloudinary...","service":"media-service","timestamp":"2025-08-23T12:57:16.735Z"}
+{"level":"info","message":"2. Successfully uploaded to Cloudinary. Public ID: gdkeewou1zall6gywx3i","service":"media-service","timestamp":"2025-08-23T12:57:19.496Z"}
+{"level":"info","message":"3. Mongoose document created in memory.","service":"media-service","timestamp":"2025-08-23T12:57:19.502Z"}
+{"level":"info","message":"4. About to save to MongoDB...","service":"media-service","timestamp":"2025-08-23T12:57:19.502Z"}
+{"level":"info","message":"5. Successfully saved to MongoDB.","service":"media-service","timestamp":"2025-08-23T12:57:19.603Z"}
+{"level":"info","message":"6. Sending success response to client.","service":"media-service","timestamp":"2025-08-23T12:57:19.603Z"}
+{"level":"info","message":"Cloudinary Cloud Name: dm6rftrdv","service":"media-service","timestamp":"2025-08-23T12:57:40.900Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-23T12:57:40.936Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-23T12:57:41.731Z"}
+{"level":"info","message":"--- Cloudinary Ping Test ---","service":"media-service","timestamp":"2025-08-23T12:57:42.985Z"}
+{"level":"info","message":"Ping Success! Connection to Cloudinary is working.","service":"media-service","timestamp":"2025-08-23T12:57:42.986Z"}
+{"level":"info","message":{"rate_limit_allowed":500,"rate_limit_remaining":498,"rate_limit_reset_at":"2025-08-23T13:00:00.000Z","status":"ok"},"service":"media-service","timestamp":"2025-08-23T12:57:42.987Z"}
+{"level":"info","message":"--------------------------","service":"media-service","timestamp":"2025-08-23T12:57:42.987Z"}
+{"level":"info","message":"Received POST to /api/media/upload","service":"media-service","timestamp":"2025-08-23T12:57:48.144Z"}
+{"level":"info","message":"Body: {}","service":"media-service","timestamp":"2025-08-23T12:57:48.144Z"}
+{"level":"info","message":"--- Starting media upload process ---","service":"media-service","timestamp":"2025-08-23T12:57:48.152Z"}
+{"level":"info","message":"File details received: Rukmini_Vasanth_1729935285506_1729935294861.avif, Type: image/avif","service":"media-service","timestamp":"2025-08-23T12:57:48.152Z"}
+{"level":"info","message":"1. About to upload to Cloudinary...","service":"media-service","timestamp":"2025-08-23T12:57:48.153Z"}
+{"level":"info","message":"Cloudinary Cloud Name: dm6rftrdv","service":"media-service","timestamp":"2025-08-23T12:58:11.099Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-23T12:58:11.137Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-23T12:58:11.914Z"}
+{"level":"info","message":"--- Cloudinary Ping Test ---","service":"media-service","timestamp":"2025-08-23T12:58:13.140Z"}
+{"level":"info","message":"Ping Success! Connection to Cloudinary is working.","service":"media-service","timestamp":"2025-08-23T12:58:13.141Z"}
+{"level":"info","message":{"rate_limit_allowed":500,"rate_limit_remaining":497,"rate_limit_reset_at":"2025-08-23T13:00:00.000Z","status":"ok"},"service":"media-service","timestamp":"2025-08-23T12:58:13.141Z"}
+{"level":"info","message":"--------------------------","service":"media-service","timestamp":"2025-08-23T12:58:13.142Z"}
+{"level":"info","message":"Cloudinary Cloud Name: dm6rftrdv","service":"media-service","timestamp":"2025-08-23T12:58:13.466Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-23T12:58:13.500Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-23T12:58:14.309Z"}
+{"level":"info","message":"Received POST to /api/media/upload","service":"media-service","timestamp":"2025-08-23T12:58:15.038Z"}
+{"level":"info","message":"Body: {}","service":"media-service","timestamp":"2025-08-23T12:58:15.038Z"}
+{"level":"info","message":"--- Starting media upload process ---","service":"media-service","timestamp":"2025-08-23T12:58:15.043Z"}
+{"level":"info","message":"File details received: Rukmini_Vasanth_1729935285506_1729935294861.avif, Type: image/avif","service":"media-service","timestamp":"2025-08-23T12:58:15.043Z"}
+{"level":"info","message":"1. About to upload to Cloudinary...","service":"media-service","timestamp":"2025-08-23T12:58:15.044Z"}
+{"level":"info","message":"--- Cloudinary Ping Test ---","service":"media-service","timestamp":"2025-08-23T12:58:15.470Z"}
+{"level":"info","message":"Ping Success! Connection to Cloudinary is working.","service":"media-service","timestamp":"2025-08-23T12:58:15.471Z"}
+{"level":"info","message":{"rate_limit_allowed":500,"rate_limit_remaining":497,"rate_limit_reset_at":"2025-08-23T13:00:00.000Z","status":"ok"},"service":"media-service","timestamp":"2025-08-23T12:58:15.472Z"}
+{"level":"info","message":"--------------------------","service":"media-service","timestamp":"2025-08-23T12:58:15.472Z"}
+{"level":"info","message":"Cloudinary Cloud Name: dm6rftrdv","service":"media-service","timestamp":"2025-08-23T12:58:46.346Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-23T12:58:46.384Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-23T12:58:47.175Z"}
+{"level":"info","message":"--- Cloudinary Ping Test ---","service":"media-service","timestamp":"2025-08-23T12:58:48.463Z"}
+{"level":"info","message":"Ping Success! Connection to Cloudinary is working.","service":"media-service","timestamp":"2025-08-23T12:58:48.464Z"}
+{"level":"info","message":{"rate_limit_allowed":500,"rate_limit_remaining":495,"rate_limit_reset_at":"2025-08-23T13:00:00.000Z","status":"ok"},"service":"media-service","timestamp":"2025-08-23T12:58:48.465Z"}
+{"level":"info","message":"--------------------------","service":"media-service","timestamp":"2025-08-23T12:58:48.465Z"}
+{"level":"info","message":"Received POST to /api/media/upload","service":"media-service","timestamp":"2025-08-23T12:59:14.125Z"}
+{"level":"info","message":"Body: {}","service":"media-service","timestamp":"2025-08-23T12:59:14.126Z"}
+{"level":"info","message":"--- Starting media upload process ---","service":"media-service","timestamp":"2025-08-23T12:59:14.135Z"}
+{"level":"info","message":"File details received: Rukmini_Vasanth_1729935285506_1729935294861.avif, Type: image/avif","service":"media-service","timestamp":"2025-08-23T12:59:14.135Z"}
+{"level":"info","message":"1. About to upload to Cloudinary...","service":"media-service","timestamp":"2025-08-23T12:59:14.135Z"}
+{"level":"info","message":"2. Successfully uploaded to Cloudinary. Public ID: hsfr9caznjzmke7i0bzc","service":"media-service","timestamp":"2025-08-23T12:59:17.292Z"}
+{"level":"info","message":"3. Mongoose document created in memory.","service":"media-service","timestamp":"2025-08-23T12:59:17.303Z"}
+{"level":"info","message":"4. About to save to MongoDB...","service":"media-service","timestamp":"2025-08-23T12:59:17.303Z"}
+{"level":"error","message":"--- CATCH BLOCK EXECUTED ---","service":"media-service","timestamp":"2025-08-23T12:59:17.307Z"}
+{"_message":"Media validation failed","errors":{"userId":{"kind":"required","message":"Path `userId` is required.","name":"ValidatorError","path":"userId","properties":{"message":"Path `userId` is required.","path":"userId","type":"required"}}},"level":"error","message":"An error occurred: Media validation failed: userId: Path `userId` is required.","service":"media-service","stack":"ValidationError: Media validation failed: userId: Path `userId` is required.\n    at Document.invalidate (/Users/pavan/social-microservices/media-service/node_modules/mongoose/lib/document.js:3358:32)\n    at /Users/pavan/social-microservices/media-service/node_modules/mongoose/lib/document.js:3119:17\n    at /Users/pavan/social-microservices/media-service/node_modules/mongoose/lib/schemaType.js:1410:9\n    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)","timestamp":"2025-08-23T12:59:17.308Z"}
+{"level":"info","message":"Cloudinary Cloud Name: dm6rftrdv","service":"media-service","timestamp":"2025-08-23T12:59:26.863Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-23T12:59:26.898Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-23T12:59:27.855Z"}
+{"level":"info","message":"Received POST to /api/media/upload","service":"media-service","timestamp":"2025-08-23T12:59:28.629Z"}
+{"level":"info","message":"Body: {}","service":"media-service","timestamp":"2025-08-23T12:59:28.629Z"}
+{"level":"info","message":"--- Starting media upload process ---","service":"media-service","timestamp":"2025-08-23T12:59:28.637Z"}
+{"level":"info","message":"File details received: Rukmini_Vasanth_1729935285506_1729935294861.avif, Type: image/avif","service":"media-service","timestamp":"2025-08-23T12:59:28.637Z"}
+{"level":"info","message":"1. About to upload to Cloudinary...","service":"media-service","timestamp":"2025-08-23T12:59:28.637Z"}
+{"level":"info","message":"--- Cloudinary Ping Test ---","service":"media-service","timestamp":"2025-08-23T12:59:29.012Z"}
+{"level":"info","message":"Ping Success! Connection to Cloudinary is working.","service":"media-service","timestamp":"2025-08-23T12:59:29.013Z"}
+{"level":"info","message":{"rate_limit_allowed":500,"rate_limit_remaining":493,"rate_limit_reset_at":"2025-08-23T13:00:00.000Z","status":"ok"},"service":"media-service","timestamp":"2025-08-23T12:59:29.014Z"}
+{"level":"info","message":"--------------------------","service":"media-service","timestamp":"2025-08-23T12:59:29.014Z"}
+{"level":"info","message":"2. Successfully uploaded to Cloudinary. Public ID: cyisawrrhdhctolqrhx6","service":"media-service","timestamp":"2025-08-23T12:59:31.351Z"}
+{"level":"info","message":"3. Mongoose document created in memory.","service":"media-service","timestamp":"2025-08-23T12:59:31.357Z"}
+{"level":"info","message":"4. About to save to MongoDB...","service":"media-service","timestamp":"2025-08-23T12:59:31.357Z"}
+{"level":"info","message":"5. Successfully saved to MongoDB.","service":"media-service","timestamp":"2025-08-23T12:59:31.457Z"}
+{"level":"info","message":"6. Sending success response to client.","service":"media-service","timestamp":"2025-08-23T12:59:31.458Z"}
+{"level":"error","message":" failed to coinnect to server ","service":"media-service","timestamp":"2025-08-24T12:01:27.961Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-24T12:01:28.795Z"}
+{"level":"info","message":"--- Cloudinary Ping Test ---","service":"media-service","timestamp":"2025-08-24T12:01:30.059Z"}
+{"level":"info","message":"Ping Success! Connection to Cloudinary is working.","service":"media-service","timestamp":"2025-08-24T12:01:30.059Z"}
+{"level":"info","message":{"rate_limit_allowed":500,"rate_limit_remaining":499,"rate_limit_reset_at":"2025-08-24T13:00:00.000Z","status":"ok"},"service":"media-service","timestamp":"2025-08-24T12:01:30.060Z"}
+{"level":"info","message":"--------------------------","service":"media-service","timestamp":"2025-08-24T12:01:30.060Z"}
+{"level":"info","message":"connect to channel","service":"media-service","timestamp":"2025-08-24T12:20:50.880Z"}
+{"level":"error","message":" failed to coinnect to server ","service":"media-service","timestamp":"2025-08-24T12:20:50.881Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-24T12:20:51.808Z"}
+{"level":"info","message":"--- Cloudinary Ping Test ---","service":"media-service","timestamp":"2025-08-24T12:20:52.955Z"}
+{"level":"info","message":"Ping Success! Connection to Cloudinary is working.","service":"media-service","timestamp":"2025-08-24T12:20:52.956Z"}
+{"level":"info","message":{"rate_limit_allowed":500,"rate_limit_remaining":498,"rate_limit_reset_at":"2025-08-24T13:00:00.000Z","status":"ok"},"service":"media-service","timestamp":"2025-08-24T12:20:52.956Z"}
+{"level":"info","message":"--------------------------","service":"media-service","timestamp":"2025-08-24T12:20:52.956Z"}
+{"level":"info","message":"connect to channel","service":"media-service","timestamp":"2025-08-24T12:21:06.970Z"}
+{"level":"error","message":" failed to coinnect to server ","service":"media-service","timestamp":"2025-08-24T12:21:06.972Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-24T12:21:07.807Z"}
+{"level":"info","message":"--- Cloudinary Ping Test ---","service":"media-service","timestamp":"2025-08-24T12:21:08.975Z"}
+{"level":"info","message":"Ping Success! Connection to Cloudinary is working.","service":"media-service","timestamp":"2025-08-24T12:21:08.975Z"}
+{"level":"info","message":{"rate_limit_allowed":500,"rate_limit_remaining":498,"rate_limit_reset_at":"2025-08-24T13:00:00.000Z","status":"ok"},"service":"media-service","timestamp":"2025-08-24T12:21:08.976Z"}
+{"level":"info","message":"--------------------------","service":"media-service","timestamp":"2025-08-24T12:21:08.976Z"}
+{"level":"info","message":"connect to channel","service":"media-service","timestamp":"2025-08-24T12:21:27.592Z"}
+{"level":"error","message":" failed to coinnect to server ","service":"media-service","timestamp":"2025-08-24T12:21:27.593Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-24T12:21:28.896Z"}
+{"level":"info","message":"connect to channel","service":"media-service","timestamp":"2025-08-24T12:21:29.736Z"}
+{"level":"error","message":" failed to coinnect to server ","service":"media-service","timestamp":"2025-08-24T12:21:29.737Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-24T12:21:30.582Z"}
+{"level":"info","message":"--- Cloudinary Ping Test ---","service":"media-service","timestamp":"2025-08-24T12:21:31.753Z"}
+{"level":"info","message":"Ping Success! Connection to Cloudinary is working.","service":"media-service","timestamp":"2025-08-24T12:21:31.754Z"}
+{"level":"info","message":{"rate_limit_allowed":500,"rate_limit_remaining":498,"rate_limit_reset_at":"2025-08-24T13:00:00.000Z","status":"ok"},"service":"media-service","timestamp":"2025-08-24T12:21:31.754Z"}
+{"level":"info","message":"--------------------------","service":"media-service","timestamp":"2025-08-24T12:21:31.754Z"}
+{"level":"info","message":"connect to channel","service":"media-service","timestamp":"2025-08-24T12:22:01.091Z"}
+{"error":"handlePostdelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"media-service","timestamp":"2025-08-24T12:22:01.092Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-24T12:22:02.037Z"}
+{"level":"info","message":"--- Cloudinary Ping Test ---","service":"media-service","timestamp":"2025-08-24T12:22:03.120Z"}
+{"level":"info","message":"Ping Success! Connection to Cloudinary is working.","service":"media-service","timestamp":"2025-08-24T12:22:03.120Z"}
+{"level":"info","message":{"rate_limit_allowed":500,"rate_limit_remaining":495,"rate_limit_reset_at":"2025-08-24T13:00:00.000Z","status":"ok"},"service":"media-service","timestamp":"2025-08-24T12:22:03.121Z"}
+{"level":"info","message":"--------------------------","service":"media-service","timestamp":"2025-08-24T12:22:03.121Z"}
+{"level":"info","message":"connect to channel","service":"media-service","timestamp":"2025-08-24T12:23:46.705Z"}
+{"level":"info","message":"subscrbed to event post.delete","service":"media-service","timestamp":"2025-08-24T12:23:46.716Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-24T12:23:46.717Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-24T12:23:47.923Z"}
+{"level":"info","message":"--- Cloudinary Ping Test ---","service":"media-service","timestamp":"2025-08-24T12:23:48.779Z"}
+{"level":"info","message":"Ping Success! Connection to Cloudinary is working.","service":"media-service","timestamp":"2025-08-24T12:23:48.780Z"}
+{"level":"info","message":{"rate_limit_allowed":500,"rate_limit_remaining":493,"rate_limit_reset_at":"2025-08-24T13:00:00.000Z","status":"ok"},"service":"media-service","timestamp":"2025-08-24T12:23:48.780Z"}
+{"level":"info","message":"--------------------------","service":"media-service","timestamp":"2025-08-24T12:23:48.781Z"}
+{"level":"info","message":"connect to channel","service":"media-service","timestamp":"2025-08-24T12:23:54.265Z"}
+{"level":"info","message":"subscrbed to event post.delete","service":"media-service","timestamp":"2025-08-24T12:23:54.271Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-24T12:23:54.272Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-24T12:23:55.249Z"}
+{"level":"info","message":"--- Cloudinary Ping Test ---","service":"media-service","timestamp":"2025-08-24T12:23:56.269Z"}
+{"level":"info","message":"Ping Success! Connection to Cloudinary is working.","service":"media-service","timestamp":"2025-08-24T12:23:56.270Z"}
+{"level":"info","message":{"rate_limit_allowed":500,"rate_limit_remaining":493,"rate_limit_reset_at":"2025-08-24T13:00:00.000Z","status":"ok"},"service":"media-service","timestamp":"2025-08-24T12:23:56.270Z"}
+{"level":"info","message":"--------------------------","service":"media-service","timestamp":"2025-08-24T12:23:56.270Z"}
+{"level":"info","message":"connect to channel","service":"media-service","timestamp":"2025-08-24T12:23:58.948Z"}
+{"level":"info","message":"subscrbed to event post.delete","service":"media-service","timestamp":"2025-08-24T12:23:58.954Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-24T12:23:58.955Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-24T12:23:59.748Z"}
+{"level":"info","message":"--- Cloudinary Ping Test ---","service":"media-service","timestamp":"2025-08-24T12:24:00.945Z"}
+{"level":"info","message":"Ping Success! Connection to Cloudinary is working.","service":"media-service","timestamp":"2025-08-24T12:24:00.946Z"}
+{"level":"info","message":{"rate_limit_allowed":500,"rate_limit_remaining":492,"rate_limit_reset_at":"2025-08-24T13:00:00.000Z","status":"ok"},"service":"media-service","timestamp":"2025-08-24T12:24:00.947Z"}
+{"level":"info","message":"--------------------------","service":"media-service","timestamp":"2025-08-24T12:24:00.947Z"}
+{"level":"info","message":"connect to channel","service":"media-service","timestamp":"2025-08-24T12:24:18.724Z"}
+{"level":"info","message":"subscrbed to event post.delete","service":"media-service","timestamp":"2025-08-24T12:24:18.730Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-24T12:24:18.731Z"}
+{"level":"info","message":"Connected to MongoDB","service":"media-service","timestamp":"2025-08-24T12:24:19.500Z"}
+{"level":"info","message":"--- Cloudinary Ping Test ---","service":"media-service","timestamp":"2025-08-24T12:24:20.719Z"}
+{"level":"info","message":"Ping Success! Connection to Cloudinary is working.","service":"media-service","timestamp":"2025-08-24T12:24:20.720Z"}
+{"level":"info","message":{"rate_limit_allowed":500,"rate_limit_remaining":490,"rate_limit_reset_at":"2025-08-24T13:00:00.000Z","status":"ok"},"service":"media-service","timestamp":"2025-08-24T12:24:20.721Z"}
+{"level":"info","message":"--------------------------","service":"media-service","timestamp":"2025-08-24T12:24:20.721Z"}
+{"level":"info","message":"Received POST to /api/media/upload","service":"media-service","timestamp":"2025-08-24T12:26:09.318Z"}
+{"level":"info","message":"Body: {}","service":"media-service","timestamp":"2025-08-24T12:26:09.319Z"}
+{"level":"info","message":"--- Starting media upload process ---","service":"media-service","timestamp":"2025-08-24T12:26:09.327Z"}
+{"level":"info","message":"File details received: kidu.jpg, Type: image/jpeg","service":"media-service","timestamp":"2025-08-24T12:26:09.327Z"}
+{"level":"info","message":"1. About to upload to Cloudinary...","service":"media-service","timestamp":"2025-08-24T12:26:09.327Z"}
+{"level":"info","message":"2. Successfully uploaded to Cloudinary. Public ID: rfwmrnpao2poa0n2ff6e","service":"media-service","timestamp":"2025-08-24T12:26:12.723Z"}
+{"level":"info","message":"3. Mongoose document created in memory.","service":"media-service","timestamp":"2025-08-24T12:26:12.729Z"}
+{"level":"info","message":"4. About to save to MongoDB...","service":"media-service","timestamp":"2025-08-24T12:26:12.730Z"}
+{"level":"info","message":"5. Successfully saved to MongoDB.","service":"media-service","timestamp":"2025-08-24T12:26:12.810Z"}
+{"level":"info","message":"6. Sending success response to client.","service":"media-service","timestamp":"2025-08-24T12:26:12.810Z"}
+{"level":"error","message":"Uncaught Exception: Heartbeat timeout","service":"media-service","stack":"Error: Heartbeat timeout\n    at Heart.<anonymous> (/Users/pavan/social-microservices/media-service/node_modules/amqplib/lib/connection.js:379:21)\n    at Heart.emit (node:events:518:28)\n    at Heart.runHeartbeat (/Users/pavan/social-microservices/media-service/node_modules/amqplib/lib/heartbeat.js:88:7)\n    at listOnTimeout (node:internal/timers:588:17)\n    at process.processTimers (node:internal/timers:523:7)","timestamp":"2025-08-24T16:23:57.083Z"}
+{"code":"ENOTFOUND","hostname":"_mongodb._tcp.cluster0.jwx4bgy.mongodb.net","level":"error","message":"Connection to DB failed querySrv ENOTFOUND _mongodb._tcp.cluster0.jwx4bgy.mongodb.net","service":"media-service","stack":"Error: querySrv ENOTFOUND _mongodb._tcp.cluster0.jwx4bgy.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17)","syscall":"querySrv","timestamp":"2025-08-24T18:42:45.198Z"}
+{"level":"info","message":"connect to channel","service":"media-service","timestamp":"2025-08-24T18:42:45.217Z"}
+{"level":"info","message":"subscrbed to event post.delete","service":"media-service","timestamp":"2025-08-24T18:42:45.223Z"}
+{"level":"info","message":"Server running on port 3003","service":"media-service","timestamp":"2025-08-24T18:42:45.224Z"}
+{"level":"info","message":"Connection to Cloudinary is working.","service":"media-service","timestamp":"2025-08-24T18:42:47.377Z"}

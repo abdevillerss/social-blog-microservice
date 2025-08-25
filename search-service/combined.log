@@ -1,0 +1,368 @@
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T17:59:15.201Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T17:59:15.212Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T17:59:15.213Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T17:59:17.024Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:01:16.834Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:01:16.840Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:01:16.841Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:01:18.054Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:01:22.044Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:01:22.049Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:01:22.050Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:01:22.830Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:01:25.505Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:01:25.511Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:01:25.512Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:01:26.262Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:01:26.637Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:01:26.643Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:01:26.643Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:01:27.389Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:01:31.435Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:01:31.441Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:01:31.442Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:01:32.207Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:01:35.571Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:01:35.575Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:01:35.576Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:01:36.711Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:01:37.999Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:01:38.004Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:01:38.006Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:01:38.858Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:01:45.863Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:01:45.868Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:01:45.869Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:01:49.844Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:01:50.529Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:01:50.534Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:01:50.535Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:01:52.341Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:01:53.746Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:01:53.752Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:01:53.753Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:01:54.709Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:02:01.764Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:02:01.771Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:02:01.771Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:02:02.555Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:07:50.890Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:07:50.898Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:07:50.903Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:07:50.904Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:07:51.987Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:07:54.225Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:07:54.232Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:07:54.236Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:07:54.237Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:07:55.147Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:07:59.746Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:07:59.751Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:07:59.755Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:07:59.756Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:08:00.493Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:08:05.351Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:08:05.356Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:08:05.357Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:08:06.384Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:08:25.403Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:08:25.408Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:08:25.409Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:08:26.227Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:08:42.378Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:08:42.384Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:08:42.385Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:08:43.546Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:10:17.311Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:10:17.316Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:10:17.317Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:10:19.603Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:10:19.610Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:10:19.610Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:14:22.316Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:14:22.321Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:14:22.322Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:14:23.339Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:14:28.981Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:14:28.986Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:14:28.986Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:14:29.725Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:14:32.901Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:14:32.911Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:14:32.912Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:14:33.683Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:14:43.839Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:14:43.845Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:14:43.846Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:14:47.996Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:14:47.999Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:14:48.000Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:14:48.822Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:14:52.657Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:14:52.663Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:14:52.664Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:14:53.875Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:14:53.879Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:14:53.880Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:14:54.688Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:14:56.386Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:14:56.391Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:14:56.392Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:14:57.440Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:14:57.446Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:14:57.447Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:14:58.240Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:14:59.432Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:14:59.437Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:14:59.438Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:15:00.647Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:15:15.043Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:15:15.049Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:15:15.050Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:15:15.834Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:15:16.109Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:15:16.115Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:15:16.116Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:15:17.149Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:15:39.492Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:15:39.499Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:15:39.500Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:15:44.315Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:15:44.319Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:15:44.319Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:15:50.975Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:15:50.982Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:15:50.983Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:15:53.258Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:15:53.264Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:15:53.265Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:15:54.755Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:15:54.761Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:15:54.761Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:16:02.748Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:16:02.754Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:16:02.754Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:16:12.618Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:16:12.625Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:16:12.625Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:16:47.388Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:16:47.395Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:16:47.395Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:16:50.598Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:16:50.603Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:16:50.603Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:16:52.111Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:16:52.118Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:16:52.118Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:16:54.960Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:16:54.966Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:16:54.966Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:16:55.697Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:17:02.911Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:17:02.917Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:17:02.918Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:17:03.685Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:17:04.367Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:17:04.371Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:17:04.372Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:17:05.353Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:17:07.390Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:17:07.396Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:17:07.397Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:17:08.682Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:17:09.258Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:17:09.264Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:17:09.265Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:17:09.984Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:17:11.889Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:17:11.895Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:17:11.896Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:17:12.718Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:17:17.793Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:17:17.800Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:17:17.801Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:17:18.871Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:17:36.633Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:17:36.637Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:17:36.638Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:17:37.423Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:17:38.429Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:17:38.434Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:17:38.435Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:17:39.231Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:17:49.385Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:17:49.391Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:17:49.392Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:17:50.414Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:17:51.333Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:17:51.339Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:17:51.339Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:17:52.084Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:18:11.803Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:18:11.809Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:18:11.810Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:18:13.014Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:18:15.736Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:18:15.742Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:18:15.743Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:18:17.118Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:18:17.124Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:18:17.124Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:18:17.891Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:18:18.759Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:18:18.782Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:18:18.782Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:18:19.885Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:18:25.427Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:18:25.433Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:18:25.434Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:18:26.463Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:18:32.683Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:18:32.689Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:18:32.690Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:18:33.494Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:18:45.761Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:18:45.767Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:18:45.768Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:18:46.554Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:18:49.427Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:18:49.433Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:18:49.434Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:18:50.248Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:18:56.869Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:18:56.875Z"}
+{"error":"handledelete is not defined","level":"error","message":"Failed to connect to RabbitMQ","service":"post-service","timestamp":"2025-08-24T18:18:56.875Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:18:57.815Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:19:18.178Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:19:18.184Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:19:18.187Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:19:18.188Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:19:19.103Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:21:05.613Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:21:05.620Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:21:05.623Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:21:05.624Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:21:06.544Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:21:06.549Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:21:06.553Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:21:06.553Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:21:07.697Z"}
+{"0":" ","1":"e","10":"u","11":"r","12":"e","13":"d","14":" ","2":"r","3":"r","4":"o","5":"r","6":" ","7":"o","8":"c","9":"c","level":"error","message":"newcreatedpost is not defined","service":"post-service","stack":"ReferenceError: newcreatedpost is not defined\n    at handlesearch (/Users/pavan/social-microservices/search-service/src/eventHandler/event-search.js:8:19)\n    at /Users/pavan/social-microservices/search-service/src/utils/rabbitmq.js:42:7\n    at Channel.dispatchMessage (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:489:14)\n    at Channel.handleDelivery (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:498:17)\n    at Channel.emit (node:events:518:28)\n    at /Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:395:10\n    at Channel.content [as handleMessage] (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:448:9)\n    at Channel.acceptMessageFrame (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:232:33)\n    at Channel.accept (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:302:19)\n    at Connection.mainAccept [as accept] (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/connection.js:579:33)","timestamp":"2025-08-24T18:21:50.740Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:25:59.201Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:25:59.207Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:25:59.211Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:25:59.211Z"}
+{"0":" ","1":"e","10":"u","11":"r","12":"e","13":"d","14":" ","2":"r","3":"r","4":"o","5":"r","6":" ","7":"o","8":"c","9":"c","level":"error","message":"newcreatedpost is not defined","service":"post-service","stack":"ReferenceError: newcreatedpost is not defined\n    at handlesearch (/Users/pavan/social-microservices/search-service/src/eventHandler/event-search.js:8:19)\n    at /Users/pavan/social-microservices/search-service/src/utils/rabbitmq.js:42:7\n    at Channel.dispatchMessage (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:489:14)\n    at Channel.handleDelivery (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:498:17)\n    at Channel.emit (node:events:518:28)\n    at /Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:395:10\n    at Channel.content [as handleMessage] (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:448:9)\n    at Channel.acceptMessageFrame (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:232:33)\n    at Channel.accept (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:302:19)\n    at Connection.mainAccept [as accept] (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/connection.js:579:33)","timestamp":"2025-08-24T18:26:18.494Z"}
+{"cause":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":30,"maxElectionId":null,"maxSetVersion":null,"servers":{"ac-ikk3ewa-shard-00-00.jwx4bgy.mongodb.net:27017":{"$clusterTime":{"clusterTime":{"$timestamp":{"i":2,"t":1756059980}},"signature":{"hash":{"$binary":{"base64":"yXY+XSWHuT8/LoTqgiI8vi5VThw=","subType":"00"}},"keyId":7487343382478455000}},"address":"ac-ikk3ewa-shard-00-00.jwx4bgy.mongodb.net:27017","arbiters":[],"electionId":null,"error":null,"hosts":["ac-ikk3ewa-shard-00-00.jwx4bgy.mongodb.net:27017","ac-ikk3ewa-shard-00-01.jwx4bgy.mongodb.net:27017","ac-ikk3ewa-shard-00-02.jwx4bgy.mongodb.net:27017"],"iscryptd":false,"lastUpdateTime":28208157,"lastWriteDate":{"$date":"2025-08-24T18:26:20Z"},"logicalSessionTimeoutMinutes":30,"maxBsonObjectSize":16777216,"maxMessageSizeBytes":48000000,"maxWireVersion":25,"maxWriteBatchSize":100000,"me":"ac-ikk3ewa-shard-00-00.jwx4bgy.mongodb.net:27017","minRoundTripTime":68,"minWireVersion":0,"passives":[],"primary":"ac-ikk3ewa-shard-00-01.jwx4bgy.mongodb.net:27017","roundTripTime":153.33333333333334,"setName":"atlas-lgrjzs-shard-0","setVersion":49,"tags":{"availabilityZone":"aps1-az1","diskState":"READY","nodeType":"ELECTABLE","provider":"AWS","region":"AP_SOUTH_1","workloadType":"OPERATIONAL"},"topologyVersion":{"counter":4,"processId":{"$oid":"68aaf73375cbc2a043b9e0e9"}},"type":"RSSecondary"},"ac-ikk3ewa-shard-00-01.jwx4bgy.mongodb.net:27017":{"$clusterTime":null,"address":"ac-ikk3ewa-shard-00-01.jwx4bgy.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":28217152,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-ikk3ewa-shard-00-02.jwx4bgy.mongodb.net:27017":{"$clusterTime":{"clusterTime":{"$timestamp":{"i":2,"t":1756059980}},"signature":{"hash":{"$binary":{"base64":"yXY+XSWHuT8/LoTqgiI8vi5VThw=","subType":"00"}},"keyId":7487343382478455000}},"address":"ac-ikk3ewa-shard-00-02.jwx4bgy.mongodb.net:27017","arbiters":[],"electionId":null,"error":null,"hosts":["ac-ikk3ewa-shard-00-00.jwx4bgy.mongodb.net:27017","ac-ikk3ewa-shard-00-01.jwx4bgy.mongodb.net:27017","ac-ikk3ewa-shard-00-02.jwx4bgy.mongodb.net:27017"],"iscryptd":false,"lastUpdateTime":28208239,"lastWriteDate":{"$date":"2025-08-24T18:26:20Z"},"logicalSessionTimeoutMinutes":30,"maxBsonObjectSize":16777216,"maxMessageSizeBytes":48000000,"maxWireVersion":25,"maxWriteBatchSize":100000,"me":"ac-ikk3ewa-shard-00-02.jwx4bgy.mongodb.net:27017","minRoundTripTime":91,"minWireVersion":0,"passives":[],"primary":"ac-ikk3ewa-shard-00-01.jwx4bgy.mongodb.net:27017","roundTripTime":146.33333333333334,"setName":"atlas-lgrjzs-shard-0","setVersion":49,"tags":{"availabilityZone":"aps1-az2","diskState":"READY","nodeType":"ELECTABLE","provider":"AWS","region":"AP_SOUTH_1","workloadType":"OPERATIONAL"},"topologyVersion":{"counter":3,"processId":{"$oid":"68aaf81debba12e2a7deb219"}},"type":"RSSecondary"}},"setName":"atlas-lgrjzs-shard-0","stale":false,"type":"ReplicaSetNoPrimary"},"errorLabelSet":{},"level":"error","message":"getaddrinfo ENOTFOUND ac-ikk3ewa-shard-00-01.jwx4bgy.mongodb.net","reason":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":30,"maxElectionId":null,"maxSetVersion":null,"servers":{"ac-ikk3ewa-shard-00-00.jwx4bgy.mongodb.net:27017":{"$clusterTime":{"clusterTime":{"$timestamp":{"i":2,"t":1756059980}},"signature":{"hash":{"$binary":{"base64":"yXY+XSWHuT8/LoTqgiI8vi5VThw=","subType":"00"}},"keyId":7487343382478455000}},"address":"ac-ikk3ewa-shard-00-00.jwx4bgy.mongodb.net:27017","arbiters":[],"electionId":null,"error":null,"hosts":["ac-ikk3ewa-shard-00-00.jwx4bgy.mongodb.net:27017","ac-ikk3ewa-shard-00-01.jwx4bgy.mongodb.net:27017","ac-ikk3ewa-shard-00-02.jwx4bgy.mongodb.net:27017"],"iscryptd":false,"lastUpdateTime":28208157,"lastWriteDate":{"$date":"2025-08-24T18:26:20Z"},"logicalSessionTimeoutMinutes":30,"maxBsonObjectSize":16777216,"maxMessageSizeBytes":48000000,"maxWireVersion":25,"maxWriteBatchSize":100000,"me":"ac-ikk3ewa-shard-00-00.jwx4bgy.mongodb.net:27017","minRoundTripTime":68,"minWireVersion":0,"passives":[],"primary":"ac-ikk3ewa-shard-00-01.jwx4bgy.mongodb.net:27017","roundTripTime":153.33333333333334,"setName":"atlas-lgrjzs-shard-0","setVersion":49,"tags":{"availabilityZone":"aps1-az1","diskState":"READY","nodeType":"ELECTABLE","provider":"AWS","region":"AP_SOUTH_1","workloadType":"OPERATIONAL"},"topologyVersion":{"counter":4,"processId":{"$oid":"68aaf73375cbc2a043b9e0e9"}},"type":"RSSecondary"},"ac-ikk3ewa-shard-00-01.jwx4bgy.mongodb.net:27017":{"$clusterTime":null,"address":"ac-ikk3ewa-shard-00-01.jwx4bgy.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":28217152,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-ikk3ewa-shard-00-02.jwx4bgy.mongodb.net:27017":{"$clusterTime":{"clusterTime":{"$timestamp":{"i":2,"t":1756059980}},"signature":{"hash":{"$binary":{"base64":"yXY+XSWHuT8/LoTqgiI8vi5VThw=","subType":"00"}},"keyId":7487343382478455000}},"address":"ac-ikk3ewa-shard-00-02.jwx4bgy.mongodb.net:27017","arbiters":[],"electionId":null,"error":null,"hosts":["ac-ikk3ewa-shard-00-00.jwx4bgy.mongodb.net:27017","ac-ikk3ewa-shard-00-01.jwx4bgy.mongodb.net:27017","ac-ikk3ewa-shard-00-02.jwx4bgy.mongodb.net:27017"],"iscryptd":false,"lastUpdateTime":28208239,"lastWriteDate":{"$date":"2025-08-24T18:26:20Z"},"logicalSessionTimeoutMinutes":30,"maxBsonObjectSize":16777216,"maxMessageSizeBytes":48000000,"maxWireVersion":25,"maxWriteBatchSize":100000,"me":"ac-ikk3ewa-shard-00-02.jwx4bgy.mongodb.net:27017","minRoundTripTime":91,"minWireVersion":0,"passives":[],"primary":"ac-ikk3ewa-shard-00-01.jwx4bgy.mongodb.net:27017","roundTripTime":146.33333333333334,"setName":"atlas-lgrjzs-shard-0","setVersion":49,"tags":{"availabilityZone":"aps1-az2","diskState":"READY","nodeType":"ELECTABLE","provider":"AWS","region":"AP_SOUTH_1","workloadType":"OPERATIONAL"},"topologyVersion":{"counter":3,"processId":{"$oid":"68aaf81debba12e2a7deb219"}},"type":"RSSecondary"}},"setName":"atlas-lgrjzs-shard-0","stale":false,"type":"ReplicaSetNoPrimary"},"service":"post-service","stack":"MongooseServerSelectionError: getaddrinfo ENOTFOUND ac-ikk3ewa-shard-00-01.jwx4bgy.mongodb.net\n    at _handleConnectionErrors (/Users/pavan/social-microservices/search-service/node_modules/mongoose/lib/connection.js:1165:11)\n    at NativeConnection.openUri (/Users/pavan/social-microservices/search-service/node_modules/mongoose/lib/connection.js:1096:11)","timestamp":"2025-08-24T18:26:29.277Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:28:15.988Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:28:16.000Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:28:16.005Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:28:16.005Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:28:17.110Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:28:23.895Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:28:23.901Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:28:23.904Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:28:23.905Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:28:24.902Z"}
+{"0":" ","1":"e","10":"u","11":"r","12":"e","13":"d","14":" ","2":"r","3":"r","4":"o","5":"r","6":" ","7":"o","8":"c","9":"c","level":"error","message":"Cannot access 'newcreatedpost' before initialization","service":"post-service","stack":"ReferenceError: Cannot access 'newcreatedpost' before initialization\n    at handlesearch (/Users/pavan/social-microservices/search-service/src/eventHandler/event-search.js:8:19)\n    at /Users/pavan/social-microservices/search-service/src/utils/rabbitmq.js:42:7\n    at Channel.dispatchMessage (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:489:14)\n    at Channel.handleDelivery (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:498:17)\n    at Channel.emit (node:events:518:28)\n    at /Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:395:10\n    at Channel.content [as handleMessage] (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:448:9)\n    at Channel.acceptMessageFrame (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:232:33)\n    at Channel.accept (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:302:19)\n    at Connection.mainAccept [as accept] (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/connection.js:579:33)","timestamp":"2025-08-24T18:28:48.911Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:30:38.114Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:30:38.121Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:30:38.124Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:30:38.124Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:30:39.082Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:31:02.320Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:31:02.327Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:31:02.331Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:31:02.331Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:31:03.130Z"}
+{"constent":" post 2","createdAt":"2025-08-24T18:31:19.254Z","level":"info","message":"Indexing new post for search:","postId":"68ab5a7774880b0ee915648e","service":"post-service","timestamp":"2025-08-24T18:31:19.343Z","userId":"68ab04900de87f3df766f327"}
+{"level":"error","message":"Error while indexing post for search: Search is not defined","service":"post-service","stack":"ReferenceError: Search is not defined\n    at handlesearch (/Users/pavan/social-microservices/search-service/src/eventHandler/event-search.js:12:35)\n    at /Users/pavan/social-microservices/search-service/src/utils/rabbitmq.js:42:7\n    at Channel.dispatchMessage (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:489:14)\n    at Channel.handleDelivery (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:498:17)\n    at Channel.emit (node:events:518:28)\n    at /Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:395:10\n    at Channel.content [as handleMessage] (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:448:9)\n    at Channel.acceptMessageFrame (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:232:33)\n    at Channel.accept (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/channel.js:302:19)\n    at Connection.mainAccept [as accept] (/Users/pavan/social-microservices/search-service/node_modules/amqplib/lib/connection.js:579:33)","timestamp":"2025-08-24T18:31:19.344Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:32:21.833Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:32:21.841Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:32:21.846Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:32:21.846Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:32:23.267Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:33:17.241Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:33:17.247Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:33:17.251Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:33:17.252Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:33:18.084Z"}
+{"constent":" post 3","createdAt":"2025-08-24T18:33:27.718Z","level":"info","message":"Indexing new post for search:","postId":"68ab5af774880b0ee9156490","service":"post-service","timestamp":"2025-08-24T18:33:27.793Z","userId":"68ab04900de87f3df766f327"}
+{"_message":"search validation failed","errors":{"content":{"kind":"required","message":"Path `content` is required.","name":"ValidatorError","path":"content","properties":{"message":"Path `content` is required.","path":"content","type":"required"}},"postId":{"kind":"required","message":"Path `postId` is required.","name":"ValidatorError","path":"postId","properties":{"message":"Path `postId` is required.","path":"postId","type":"required"}},"userId":{"kind":"required","message":"Path `userId` is required.","name":"ValidatorError","path":"userId","properties":{"message":"Path `userId` is required.","path":"userId","type":"required"}}},"level":"error","message":"Error while indexing post for search: search validation failed: userId: Path `userId` is required., postId: Path `postId` is required., content: Path `content` is required.","service":"post-service","stack":"ValidationError: search validation failed: userId: Path `userId` is required., postId: Path `postId` is required., content: Path `content` is required.\n    at Document.invalidate (/Users/pavan/social-microservices/search-service/node_modules/mongoose/lib/document.js:3358:32)\n    at /Users/pavan/social-microservices/search-service/node_modules/mongoose/lib/document.js:3119:17\n    at /Users/pavan/social-microservices/search-service/node_modules/mongoose/lib/schemaType.js:1416:9\n    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)","timestamp":"2025-08-24T18:33:27.803Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:36:35.504Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:36:35.509Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:36:35.514Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:36:35.514Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:36:36.468Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:37:24.459Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:37:24.468Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:37:24.473Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:37:24.474Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:37:25.524Z"}
+{"level":"error","message":"Received an invalid or empty event from RabbitMQ.","service":"post-service","timestamp":"2025-08-24T18:38:22.964Z"}
+{"level":"error","message":"Received an invalid or empty event from RabbitMQ.","service":"post-service","timestamp":"2025-08-24T18:43:11.614Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:46:06.759Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:46:06.768Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:46:06.769Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:46:06.770Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:46:07.812Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:47:10.857Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:47:10.863Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:47:10.867Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:47:10.868Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:47:12.025Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:47:12.044Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:47:12.071Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:47:12.072Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:47:12.902Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:47:16.199Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:47:16.206Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:47:16.210Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:47:16.211Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:47:17.008Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:47:17.702Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:47:17.708Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:47:17.712Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:47:17.712Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:47:18.472Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:47:28.307Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:47:28.311Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:47:28.313Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:47:28.313Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:47:29.105Z"}
+{"level":"info","message":"Successfully indexed post with ID: 68ab5e679175c7ff63f42f01","service":"post-service","timestamp":"2025-08-24T18:48:08.184Z"}
+{"code":11000,"errorLabelSet":{},"errorResponse":{"code":11000,"errmsg":"E11000 duplicate key error collection: test.searches index: userId_1 dup key: { userId: \"68ab04900de87f3df766f327\" }","index":0,"keyPattern":{"userId":1},"keyValue":{"userId":"68ab04900de87f3df766f327"}},"index":0,"keyPattern":{"userId":1},"keyValue":{"userId":"68ab04900de87f3df766f327"},"level":"error","message":"Error while indexing post for search: E11000 duplicate key error collection: test.searches index: userId_1 dup key: { userId: \"68ab04900de87f3df766f327\" }","service":"post-service","stack":"MongoServerError: E11000 duplicate key error collection: test.searches index: userId_1 dup key: { userId: \"68ab04900de87f3df766f327\" }\n    at InsertOneOperation.execute (/Users/pavan/social-microservices/search-service/node_modules/mongodb/lib/operations/insert.js:51:19)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async tryOperation (/Users/pavan/social-microservices/search-service/node_modules/mongodb/lib/operations/execute_operation.js:207:20)\n    at async executeOperation (/Users/pavan/social-microservices/search-service/node_modules/mongodb/lib/operations/execute_operation.js:75:16)\n    at async Collection.insertOne (/Users/pavan/social-microservices/search-service/node_modules/mongodb/lib/collection.js:157:16)","timestamp":"2025-08-24T18:48:54.336Z"}
+{"level":"info","message":"Received POST to /api/search/posts/query=la","service":"post-service","timestamp":"2025-08-24T18:49:53.559Z"}
+{"level":"info","message":"Body: {\"content\":\" lalalla\"}","service":"post-service","timestamp":"2025-08-24T18:49:53.560Z"}
+{"level":"info","message":"Received GET to /api/search/posts/query=la","service":"post-service","timestamp":"2025-08-24T18:50:41.428Z"}
+{"level":"info","message":"Body: {}","service":"post-service","timestamp":"2025-08-24T18:50:41.430Z"}
+{"level":"info","message":"Received GET to /api/search/posts/query=lalalla","service":"post-service","timestamp":"2025-08-24T18:51:23.837Z"}
+{"level":"info","message":"Body: {}","service":"post-service","timestamp":"2025-08-24T18:51:23.837Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:54:35.421Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:54:35.428Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:54:35.432Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:54:35.432Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:54:36.710Z"}
+{"level":"info","message":"Successfully indexed post with ID: 68ab603b9175c7ff63f42f05","service":"post-service","timestamp":"2025-08-24T18:55:55.864Z"}
+{"level":"info","message":"Received GET to /api/search/posts/query=post1","service":"post-service","timestamp":"2025-08-24T18:56:30.530Z"}
+{"level":"info","message":"Body: {}","service":"post-service","timestamp":"2025-08-24T18:56:30.531Z"}
+{"level":"info","message":"Received GET to /api/search/posts?query=post1","service":"post-service","timestamp":"2025-08-24T18:56:44.338Z"}
+{"level":"info","message":"Body: {}","service":"post-service","timestamp":"2025-08-24T18:56:44.340Z"}
+{"level":"info","message":"Received GET to /api/search/post?query=post1","service":"post-service","timestamp":"2025-08-24T18:57:01.444Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T18:59:21.375Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T18:59:21.382Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T18:59:21.385Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T18:59:21.386Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T18:59:22.479Z"}
+{"level":"info","message":"Received GET to /api/search/post?query=post1","service":"post-service","timestamp":"2025-08-24T18:59:31.244Z"}
+{"level":"info","message":"Body: {}","service":"post-service","timestamp":"2025-08-24T18:59:31.244Z"}
+{"level":"info","message":"search starting ","service":"post-service","timestamp":"2025-08-24T18:59:31.245Z"}
+{"level":"error","message":"Error while deleting a post: unknown top level operator: $test. If you have a field name that starts with a '$' symbol, consider using $getField or $setField.","service":"post-service","timestamp":"2025-08-24T18:59:31.325Z"}
+{"level":"info","message":"connect to channel","service":"post-service","timestamp":"2025-08-24T19:02:16.132Z"}
+{"level":"info","message":"subscrbed to event post.created","service":"post-service","timestamp":"2025-08-24T19:02:16.139Z"}
+{"level":"info","message":"subscrbed to event post.deleted","service":"post-service","timestamp":"2025-08-24T19:02:16.144Z"}
+{"level":"info","message":"Server running on port 3004","service":"post-service","timestamp":"2025-08-24T19:02:16.144Z"}
+{"level":"info","message":"Connected to MongoDB","service":"post-service","timestamp":"2025-08-24T19:02:17.190Z"}
+{"level":"info","message":"Received GET to /api/search/post?query=post1","service":"post-service","timestamp":"2025-08-24T19:02:20.867Z"}
+{"level":"info","message":"Body: {}","service":"post-service","timestamp":"2025-08-24T19:02:20.868Z"}
+{"level":"info","message":"Search starting","service":"post-service","timestamp":"2025-08-24T19:02:20.868Z"}

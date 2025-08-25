@@ -1,0 +1,497 @@
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-17T09:51:06.535Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-17T09:51:06.536Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-17T09:51:06.537Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:44:47.007Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:44:47.012Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:44:47.013Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:44:55.746Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:44:55.748Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:44:55.748Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:44:57.653Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:44:57.654Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:44:57.654Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:45:05.740Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:45:05.741Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:45:05.742Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:45:07.735Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:45:07.737Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:45:07.737Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:45:10.209Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:45:10.210Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:45:10.210Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:45:16.993Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:45:16.994Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:45:16.994Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:45:22.471Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:45:22.473Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:45:22.473Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:45:23.692Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:45:23.693Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:45:23.694Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:45:28.634Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:45:28.636Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:45:28.636Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:45:33.126Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:45:33.127Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:45:33.127Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:45:39.112Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:45:39.113Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:45:39.113Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:45:41.701Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:45:41.702Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:45:41.702Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:45:45.928Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:45:45.929Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:45:45.929Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:45:48.459Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:45:48.460Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:45:48.460Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:45:51.451Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:45:51.453Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:45:51.453Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:45:53.733Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:45:53.734Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:45:53.734Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:46:00.504Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:46:00.535Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:46:00.535Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:46:02.708Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:46:02.710Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:46:02.710Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:46:50.097Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:46:50.099Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:46:50.099Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:46:58.819Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:46:58.820Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:46:58.820Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:47:00.651Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:47:00.652Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:47:00.653Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:47:02.723Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:47:02.724Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:47:02.724Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:47:11.743Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:47:11.744Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:47:11.745Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:47:12.881Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:47:12.882Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:47:12.882Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:51:49.157Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:51:49.159Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:51:49.159Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:51:51.907Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:51:51.909Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:51:51.909Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:52:00.784Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:52:00.785Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:52:00.785Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:52:04.521Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:52:04.522Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:52:04.523Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:52:06.412Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:52:06.414Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:52:06.414Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:52:10.084Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:52:10.086Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:52:10.086Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:52:11.987Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:52:11.988Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:52:11.988Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:52:20.882Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:52:20.884Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:52:20.884Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:52:24.674Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:52:24.675Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:52:24.675Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:52:32.371Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:52:32.372Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:52:32.372Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:52:33.639Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:52:33.640Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:52:33.640Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:52:39.776Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:52:39.777Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:52:39.778Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:52:43.762Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:52:43.763Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:52:43.763Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:53:10.933Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:53:10.934Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:53:10.934Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:53:14.123Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:53:14.124Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:53:14.124Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:53:15.317Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:53:15.318Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:53:15.318Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:53:17.310Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:53:17.311Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:53:17.311Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:53:18.537Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:53:18.538Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:53:18.538Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:53:23.674Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:53:23.675Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:53:23.675Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:53:28.932Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:53:28.933Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:53:28.933Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:53:31.155Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:53:31.156Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:53:31.156Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:53:33.616Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:53:33.617Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:53:33.617Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:54:15.510Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:54:15.513Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:54:15.513Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:54:16.427Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:54:16.428Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:54:16.428Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:54:19.351Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:54:19.353Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:54:19.353Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:54:40.982Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:54:40.983Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:54:40.984Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:54:52.257Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:54:52.259Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:54:52.259Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:54:53.841Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:54:53.842Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:54:53.842Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:54:55.522Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:54:55.523Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:54:55.523Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:55:00.477Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:55:00.479Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:55:00.479Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:55:07.999Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:55:08.000Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:55:08.000Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:55:10.444Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:55:10.446Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:55:10.446Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:55:13.874Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:55:13.875Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:55:13.875Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:55:17.092Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:55:17.093Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:55:17.094Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:55:18.577Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:55:18.579Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:55:18.579Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:55:25.480Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:55:25.482Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:55:25.482Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:55:32.642Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:55:32.643Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:55:32.644Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:55:35.648Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:55:35.649Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:55:35.649Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:55:41.552Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:55:41.553Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:55:41.553Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:55:46.457Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:55:46.458Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:55:46.459Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:55:48.438Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:55:48.439Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:55:48.440Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:55:50.966Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:55:50.967Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:55:50.967Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:55:55.722Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:55:55.725Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:55:55.725Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:55:59.511Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:55:59.513Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:55:59.513Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:56:01.626Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:56:01.628Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:56:01.628Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:56:04.242Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:56:04.244Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:56:04.244Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:56:12.135Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:56:12.137Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:56:12.137Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:56:15.042Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:56:15.043Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:56:15.044Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:56:17.355Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:56:17.356Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:56:17.356Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:56:19.436Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:56:19.437Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:56:19.437Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:56:30.526Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:56:30.528Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:56:30.528Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:56:51.787Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:56:51.789Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:56:51.789Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:56:54.052Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:56:54.053Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:56:54.053Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:57:13.061Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:57:13.066Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:57:13.067Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:57:30.518Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:57:30.519Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:57:30.519Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:57:31.754Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:57:31.756Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:57:31.756Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:57:32.895Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:57:32.896Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:57:32.896Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T12:58:02.686Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T12:58:02.687Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T12:58:02.687Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T13:00:24.062Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T13:00:24.067Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T13:00:24.067Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T13:00:25.345Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T13:00:25.346Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T13:00:25.346Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T13:00:30.595Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T13:00:30.596Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T13:00:30.596Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T13:00:57.346Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T13:00:57.352Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T13:00:57.353Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T13:02:29.078Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T13:02:29.080Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T13:02:29.080Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T13:02:50.923Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T13:02:50.924Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T13:02:50.924Z"}
+{"level":"info","message":"Gateway running on port 8000","service":"api-gateway","timestamp":"2025-08-18T13:03:20.069Z"}
+{"level":"info","message":"identityv service running on http://localhost:3000","service":"api-gateway","timestamp":"2025-08-18T13:03:20.070Z"}
+{"level":"info","message":"redis url redis://localhost:6379","service":"api-gateway","timestamp":"2025-08-18T13:03:20.070Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-18T17:47:38.676Z"}
+{"level":"info","message":"Identity service running on http://localhost:3001","service":"api-gateway","timestamp":"2025-08-18T17:47:38.678Z"}
+{"level":"info","message":"Post service running on http://localhost:3003","service":"api-gateway","timestamp":"2025-08-18T17:47:38.678Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-18T17:47:42.519Z"}
+{"level":"info","message":"Identity service running on http://localhost:3001","service":"api-gateway","timestamp":"2025-08-18T17:47:42.521Z"}
+{"level":"info","message":"Post service running on http://localhost:3003","service":"api-gateway","timestamp":"2025-08-18T17:47:42.521Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-18T17:50:27.072Z"}
+{"level":"info","message":"Identity service running on http://localhost:3001","service":"api-gateway","timestamp":"2025-08-18T17:50:27.073Z"}
+{"level":"info","message":"Post service running on http://localhost:3003","service":"api-gateway","timestamp":"2025-08-18T17:50:27.074Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-18T17:50:30.316Z"}
+{"level":"info","message":"Identity service running on http://localhost:3001","service":"api-gateway","timestamp":"2025-08-18T17:50:30.318Z"}
+{"level":"info","message":"Post service running on http://localhost:3003","service":"api-gateway","timestamp":"2025-08-18T17:50:30.318Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-18T17:50:32.372Z"}
+{"level":"info","message":"Identity service running on http://localhost:3001","service":"api-gateway","timestamp":"2025-08-18T17:50:32.374Z"}
+{"level":"info","message":"Post service running on http://localhost:3003","service":"api-gateway","timestamp":"2025-08-18T17:50:32.374Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-18T17:53:58.713Z"}
+{"level":"info","message":"Identity service target: http://localhost:3001","service":"api-gateway","timestamp":"2025-08-18T17:53:58.718Z"}
+{"level":"info","message":"Post service target: http://localhost:3003","service":"api-gateway","timestamp":"2025-08-18T17:53:58.718Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-18T18:05:02.820Z"}
+{"level":"info","message":"Identity service target: http://localhost:3001","service":"api-gateway","timestamp":"2025-08-18T18:05:02.821Z"}
+{"level":"info","message":"Post service target: http://localhost:3003","service":"api-gateway","timestamp":"2025-08-18T18:05:02.821Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-18T18:10:06.601Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-18T18:10:45.089Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-18T18:16:42.196Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-18T18:22:00.641Z"}
+{"level":"info","message":"Identity service target: http://localhost:3001","service":"api-gateway","timestamp":"2025-08-18T18:22:00.647Z"}
+{"level":"info","message":"Post service target: http://localhost:3003","service":"api-gateway","timestamp":"2025-08-18T18:22:00.647Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-18T18:30:02.148Z"}
+{"level":"error","message":"Proxy error occurred: ","service":"api-gateway","timestamp":"2025-08-18T18:30:02.172Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-18T18:35:36.142Z"}
+{"level":"info","message":"Identity service target: http://localhost:3001","service":"api-gateway","timestamp":"2025-08-18T18:35:36.143Z"}
+{"level":"info","message":"Post service target: http://localhost:3002","service":"api-gateway","timestamp":"2025-08-18T18:35:36.143Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-18T18:35:42.347Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-18T18:37:19.153Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-18T18:37:20.121Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-18T18:37:20.749Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-18T18:37:22.270Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-18T18:37:28.496Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-18T18:55:14.056Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-18T18:55:28.210Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-18T18:55:47.148Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-18T18:59:36.310Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-18T18:59:37.336Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-18T18:59:37.903Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-18T18:59:38.616Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-18T19:00:10.968Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-20T20:43:55.667Z"}
+{"level":"info","message":"Identity service target: http://localhost:3001","service":"api-gateway","timestamp":"2025-08-20T20:43:55.668Z"}
+{"level":"info","message":"Post service target: http://localhost:3002","service":"api-gateway","timestamp":"2025-08-20T20:43:55.668Z"}
+{"level":"info","message":"Received POST request to /v1/auth/register","service":"api-gateway","timestamp":"2025-08-20T20:48:03.438Z"}
+{"level":"info","message":"Received POST request to /v1/auth/register","service":"api-gateway","timestamp":"2025-08-20T20:48:08.758Z"}
+{"level":"info","message":"Received POST request to /v1/auth/register","service":"api-gateway","timestamp":"2025-08-20T20:48:32.033Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-20T20:49:18.668Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-20T20:49:27.032Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-20T20:49:46.139Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-20T20:52:24.882Z"}
+{"level":"info","message":"Received POST request to /v1/posts/allposts","service":"api-gateway","timestamp":"2025-08-20T20:56:18.528Z"}
+{"level":"info","message":"Received GET request to /v1/posts/allposts","service":"api-gateway","timestamp":"2025-08-20T20:56:25.668Z"}
+{"level":"info","message":"Received GET request to /v1/posts/allposts","service":"api-gateway","timestamp":"2025-08-20T20:56:46.030Z"}
+{"level":"info","message":"Received GET request to /v1/posts/allposts","service":"api-gateway","timestamp":"2025-08-20T21:01:44.989Z"}
+{"level":"info","message":"Received GET request to /v1/posts/68a63588832c42d3a09aa529","service":"api-gateway","timestamp":"2025-08-20T21:02:42.256Z"}
+{"level":"warn","message":" invalid token: No token provided","service":"api-gateway","timestamp":"2025-08-20T21:02:42.257Z"}
+{"level":"info","message":"Received GET request to /v1/posts/68a63588832c42d3a09aa529","service":"api-gateway","timestamp":"2025-08-20T21:03:07.572Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-20T21:04:50.066Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-20T21:05:04.775Z"}
+{"level":"info","message":"Received GET request to /v1/posts/68a63588832c42d3a09aa529","service":"api-gateway","timestamp":"2025-08-20T21:05:11.581Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-20T21:07:10.308Z"}
+{"level":"info","message":"Received GET request to /v1/posts/68a63588832c42d3a09aa529","service":"api-gateway","timestamp":"2025-08-20T21:09:40.958Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-20T21:12:12.035Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-22T17:58:23.354Z"}
+{"level":"info","message":"Identity service target: http://localhost:3001","service":"api-gateway","timestamp":"2025-08-22T17:58:23.355Z"}
+{"level":"info","message":"Post service target: http://localhost:3002","service":"api-gateway","timestamp":"2025-08-22T17:58:23.356Z"}
+{"level":"info","message":"Post service target: http://localhost:3003","service":"api-gateway","timestamp":"2025-08-22T17:58:23.356Z"}
+{"level":"info","message":"Received POST request to /api/auth/register","service":"api-gateway","timestamp":"2025-08-22T18:14:28.391Z"}
+{"level":"info","message":"Received POST request to /api/auth/register","service":"api-gateway","timestamp":"2025-08-22T18:30:01.862Z"}
+{"level":"info","message":"Received POST request to /api/auth/register","service":"api-gateway","timestamp":"2025-08-22T18:30:03.441Z"}
+{"level":"info","message":"Received POST request to /v1/auth/register","service":"api-gateway","timestamp":"2025-08-22T18:30:42.629Z"}
+{"level":"info","message":"Received GET request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-22T18:31:40.736Z"}
+{"level":"info","message":"Received GET request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-22T18:31:59.390Z"}
+{"level":"info","message":"Received GET request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-22T18:32:00.400Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-22T18:32:55.358Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-22T18:33:07.914Z"}
+{"level":"info","message":"Received GET request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-22T18:34:44.523Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-22T18:34:50.453Z"}
+{"level":"info","message":"Received GET request to /v1/media/upload","service":"api-gateway","timestamp":"2025-08-22T18:40:20.007Z"}
+{"0":"j","1":"w","10":"m","11":"e","12":"d","2":"t","3":" ","4":"m","5":"a","6":"l","7":"f","8":"o","9":"r","level":"info","message":"Token verification failed: ","service":"api-gateway","timestamp":"2025-08-22T18:40:20.015Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"api-gateway","timestamp":"2025-08-22T18:40:28.130Z"}
+{"0":"j","1":"w","10":"m","11":"e","12":"d","2":"t","3":" ","4":"m","5":"a","6":"l","7":"f","8":"o","9":"r","level":"info","message":"Token verification failed: ","service":"api-gateway","timestamp":"2025-08-22T18:40:28.130Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"api-gateway","timestamp":"2025-08-22T18:40:29.181Z"}
+{"0":"j","1":"w","10":"m","11":"e","12":"d","2":"t","3":" ","4":"m","5":"a","6":"l","7":"f","8":"o","9":"r","level":"info","message":"Token verification failed: ","service":"api-gateway","timestamp":"2025-08-22T18:40:29.181Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"api-gateway","timestamp":"2025-08-22T18:47:38.805Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-22T18:47:57.020Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"api-gateway","timestamp":"2025-08-22T18:48:09.473Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-22T18:50:53.564Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-22T18:50:53.569Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"api-gateway","timestamp":"2025-08-22T18:51:15.881Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-22T19:00:43.343Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-22T19:02:58.731Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"api-gateway","timestamp":"2025-08-22T19:03:09.952Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"api-gateway","timestamp":"2025-08-22T19:21:44.522Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-22T19:24:00.203Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-22T19:24:00.204Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"api-gateway","timestamp":"2025-08-22T19:24:12.746Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-23T12:15:25.741Z"}
+{"level":"info","message":"Identity service target: http://localhost:3001","service":"api-gateway","timestamp":"2025-08-23T12:15:25.742Z"}
+{"level":"info","message":"Post service target: http://localhost:3002","service":"api-gateway","timestamp":"2025-08-23T12:15:25.743Z"}
+{"level":"info","message":"Post service target: http://localhost:3003","service":"api-gateway","timestamp":"2025-08-23T12:15:25.743Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-23T12:15:50.579Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"api-gateway","timestamp":"2025-08-23T12:16:21.547Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-23T12:25:01.904Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-23T12:45:52.908Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"api-gateway","timestamp":"2025-08-23T12:46:07.227Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-23T12:53:33.519Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"api-gateway","timestamp":"2025-08-23T12:54:37.717Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-23T12:54:42.064Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"api-gateway","timestamp":"2025-08-23T12:54:55.063Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"api-gateway","timestamp":"2025-08-23T12:57:16.717Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"api-gateway","timestamp":"2025-08-23T12:57:48.134Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-23T12:58:10.742Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"api-gateway","timestamp":"2025-08-23T12:58:15.028Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-23T12:58:45.952Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"api-gateway","timestamp":"2025-08-23T12:59:14.118Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"api-gateway","timestamp":"2025-08-23T12:59:28.619Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-23T13:04:34.858Z"}
+{"0":"j","1":"w","10":"d","2":"t","3":" ","4":"e","5":"x","6":"p","7":"i","8":"r","9":"e","level":"info","message":"Token verification failed: ","service":"api-gateway","timestamp":"2025-08-23T13:04:34.860Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-23T13:04:39.503Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-23T13:04:51.417Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-23T13:05:12.627Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-24T12:01:14.945Z"}
+{"level":"info","message":"Identity service target: http://localhost:3001","service":"api-gateway","timestamp":"2025-08-24T12:01:14.946Z"}
+{"level":"info","message":"Post service target: http://localhost:3002","service":"api-gateway","timestamp":"2025-08-24T12:01:14.947Z"}
+{"level":"info","message":"Post service target: http://localhost:3003","service":"api-gateway","timestamp":"2025-08-24T12:01:14.947Z"}
+{"level":"info","message":"Received POST request to /v1/auth/register","service":"api-gateway","timestamp":"2025-08-24T12:24:48.464Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-24T12:25:09.129Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"api-gateway","timestamp":"2025-08-24T12:26:09.304Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T12:27:00.607Z"}
+{"0":"j","1":"w","10":"d","2":"t","3":" ","4":"e","5":"x","6":"p","7":"i","8":"r","9":"e","level":"info","message":"Token verification failed: ","service":"api-gateway","timestamp":"2025-08-24T12:27:00.609Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T12:27:14.512Z"}
+{"level":"info","message":"Received GET request to /v1/post/68ab0522ecde57808bbb15cf","service":"api-gateway","timestamp":"2025-08-24T12:30:07.706Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/68ab0522ecde57808bbb15cf","service":"api-gateway","timestamp":"2025-08-24T12:30:15.123Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/68ab0522ecde57808bbb15cf","service":"api-gateway","timestamp":"2025-08-24T12:30:19.740Z"}
+{"level":"info","message":"Received GET request to /v1/posts/getallpost","service":"api-gateway","timestamp":"2025-08-24T12:32:38.804Z"}
+{"level":"warn","message":" invalid token: No token provided","service":"api-gateway","timestamp":"2025-08-24T12:32:38.804Z"}
+{"level":"info","message":"Received GET request to /v1/posts/getallpost","service":"api-gateway","timestamp":"2025-08-24T12:32:56.025Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/68ab0522ecde57808bbb15cf","service":"api-gateway","timestamp":"2025-08-24T12:39:21.979Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/68ab0522ecde57808bbb15cf","service":"api-gateway","timestamp":"2025-08-24T12:39:23.066Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/68ab0522ecde57808bbb15cf","service":"api-gateway","timestamp":"2025-08-24T12:39:23.812Z"}
+{"level":"info","message":"Received GET request to /v1/posts/getallpost","service":"api-gateway","timestamp":"2025-08-24T12:43:18.469Z"}
+{"level":"info","message":"Received GET request to /v1/posts/getallpost","service":"api-gateway","timestamp":"2025-08-24T12:43:19.751Z"}
+{"level":"info","message":"Received GET request to /v1/posts/getallpost","service":"api-gateway","timestamp":"2025-08-24T12:43:20.417Z"}
+{"level":"info","message":"Received GET request to /v1/posts/getallpost","service":"api-gateway","timestamp":"2025-08-24T12:43:20.871Z"}
+{"level":"info","message":"Received GET request to /v1/posts/getallpost","service":"api-gateway","timestamp":"2025-08-24T12:44:32.909Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/68ab0522ecde57808bbb15cf","service":"api-gateway","timestamp":"2025-08-24T12:45:35.547Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/68ab0522ecde57808bbb15cf","service":"api-gateway","timestamp":"2025-08-24T12:45:36.593Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/68ab0522ecde57808bbb15cf","service":"api-gateway","timestamp":"2025-08-24T12:45:37.258Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/68ab0522ecde57808bbb15cf","service":"api-gateway","timestamp":"2025-08-24T12:45:37.635Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/68ab0522ecde57808bbb15cf","service":"api-gateway","timestamp":"2025-08-24T12:45:37.949Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-24T14:55:07.291Z"}
+{"level":"info","message":"Identity service target: http://localhost:3001","service":"api-gateway","timestamp":"2025-08-24T14:55:07.293Z"}
+{"level":"info","message":"Post service target: http://localhost:3002","service":"api-gateway","timestamp":"2025-08-24T14:55:07.293Z"}
+{"level":"info","message":"Post service target: http://localhost:3004","service":"api-gateway","timestamp":"2025-08-24T14:55:07.293Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-24T14:55:38.692Z"}
+{"level":"info","message":"Identity service target: http://localhost:3001","service":"api-gateway","timestamp":"2025-08-24T14:55:38.694Z"}
+{"level":"info","message":"Post service target: http://localhost:3002","service":"api-gateway","timestamp":"2025-08-24T14:55:38.694Z"}
+{"level":"info","message":"Post service target: http://localhost:3003","service":"api-gateway","timestamp":"2025-08-24T14:55:38.694Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-24T14:55:41.948Z"}
+{"level":"info","message":"Identity service target: http://localhost:3001","service":"api-gateway","timestamp":"2025-08-24T14:55:41.949Z"}
+{"level":"info","message":"Post service target: http://localhost:3002","service":"api-gateway","timestamp":"2025-08-24T14:55:41.949Z"}
+{"level":"info","message":"Post service target: http://localhost:3003","service":"api-gateway","timestamp":"2025-08-24T14:55:41.949Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-24T14:55:43.501Z"}
+{"level":"info","message":"Identity service target: http://localhost:3001","service":"api-gateway","timestamp":"2025-08-24T14:55:43.502Z"}
+{"level":"info","message":"Post service target: http://localhost:3002","service":"api-gateway","timestamp":"2025-08-24T14:55:43.503Z"}
+{"level":"info","message":"Post service target: http://localhost:3003","service":"api-gateway","timestamp":"2025-08-24T14:55:43.503Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-24T14:55:54.657Z"}
+{"level":"info","message":"Identity service target: http://localhost:3001","service":"api-gateway","timestamp":"2025-08-24T14:55:54.658Z"}
+{"level":"info","message":"Post service target: http://localhost:3002","service":"api-gateway","timestamp":"2025-08-24T14:55:54.659Z"}
+{"level":"info","message":"Post service target: http://localhost:3003","service":"api-gateway","timestamp":"2025-08-24T14:55:54.659Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-24T14:56:06.827Z"}
+{"level":"info","message":"Identity service target: http://localhost:3001","service":"api-gateway","timestamp":"2025-08-24T14:56:06.828Z"}
+{"level":"info","message":"Post service target: http://localhost:3002","service":"api-gateway","timestamp":"2025-08-24T14:56:06.828Z"}
+{"level":"info","message":"Post service target: http://localhost:3003","service":"api-gateway","timestamp":"2025-08-24T14:56:06.828Z"}
+{"level":"info","message":"Post service target: http://localhost:3003","service":"api-gateway","timestamp":"2025-08-24T14:56:06.828Z"}
+{"level":"info","message":"Gateway running on port 3000","service":"api-gateway","timestamp":"2025-08-24T14:56:12.362Z"}
+{"level":"info","message":"Identity service target: http://localhost:3001","service":"api-gateway","timestamp":"2025-08-24T14:56:12.363Z"}
+{"level":"info","message":"Post service target: http://localhost:3002","service":"api-gateway","timestamp":"2025-08-24T14:56:12.363Z"}
+{"level":"info","message":"Post service target: http://localhost:3003","service":"api-gateway","timestamp":"2025-08-24T14:56:12.364Z"}
+{"level":"info","message":"Post service target: http://localhost:3004","service":"api-gateway","timestamp":"2025-08-24T14:56:12.364Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-24T14:57:03.085Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T14:58:26.529Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T14:58:52.024Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-24T15:00:36.057Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T15:01:01.176Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-24T17:42:33.043Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T17:42:52.589Z"}
+{"level":"error","message":"Proxy error occurred: ","service":"api-gateway","timestamp":"2025-08-24T17:42:52.602Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T17:42:53.776Z"}
+{"level":"error","message":"Proxy error occurred: ","service":"api-gateway","timestamp":"2025-08-24T17:42:53.778Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T17:42:54.628Z"}
+{"level":"error","message":"Proxy error occurred: ","service":"api-gateway","timestamp":"2025-08-24T17:42:54.632Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T17:46:55.102Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T18:02:38.013Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T18:21:50.646Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T18:26:18.395Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T18:28:48.822Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T18:31:19.239Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T18:33:27.708Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T18:38:22.870Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T18:42:54.040Z"}
+{"0":"j","1":"w","10":"d","2":"t","3":" ","4":"e","5":"x","6":"p","7":"i","8":"r","9":"e","level":"info","message":"Token verification failed: ","service":"api-gateway","timestamp":"2025-08-24T18:42:54.042Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2025-08-24T18:42:57.737Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T18:43:11.508Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T18:48:07.938Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T18:48:54.128Z"}
+{"level":"info","message":"Received POST request to /v1/search/posts/query=la","service":"api-gateway","timestamp":"2025-08-24T18:49:53.534Z"}
+{"level":"info","message":"Received GET request to /v1/search/posts/query=la","service":"api-gateway","timestamp":"2025-08-24T18:50:41.423Z"}
+{"level":"info","message":"Received GET request to /v1/search/posts/query=lalalla","service":"api-gateway","timestamp":"2025-08-24T18:51:23.832Z"}
+{"level":"info","message":"Received POST request to /v1/posts/","service":"api-gateway","timestamp":"2025-08-24T18:55:44.358Z"}
+{"level":"info","message":"Received POST request to /v1/posts/createpost","service":"api-gateway","timestamp":"2025-08-24T18:55:55.604Z"}
+{"level":"info","message":"Received GET request to /v1/search/posts/query=post1","service":"api-gateway","timestamp":"2025-08-24T18:56:30.514Z"}
+{"level":"info","message":"Received GET request to /v1/search/posts?query=post1","service":"api-gateway","timestamp":"2025-08-24T18:56:44.334Z"}
+{"level":"info","message":"Received GET request to /v1/search/post?query=post1","service":"api-gateway","timestamp":"2025-08-24T18:57:01.437Z"}
+{"level":"error","message":"Proxy error occurred: socket hang up","service":"api-gateway","timestamp":"2025-08-24T18:57:01.455Z"}
+{"level":"info","message":"Received GET request to /v1/search/post?query=post1","service":"api-gateway","timestamp":"2025-08-24T18:59:31.231Z"}
+{"level":"info","message":"Received GET request to /v1/search/post?query=post1","service":"api-gateway","timestamp":"2025-08-24T19:02:20.857Z"}
